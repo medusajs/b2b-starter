@@ -138,8 +138,9 @@ export async function middleware(request: NextRequest) {
     return pageResponse
   }
 
-  // check if the url is a static asset
-  if (request.nextUrl.pathname.includes(".")) {
+  // check if the url is a static asset: a file name only, like /robots.txt.
+  // A "." in an earlier segment, like /old-page.html/store, is a page.
+  if (/\.[a-z0-9]+$/i.test(request.nextUrl.pathname)) {
     return NextResponse.next()
   }
 

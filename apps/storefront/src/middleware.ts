@@ -17,24 +17,35 @@ async function getRegionMap(cacheId: string) {
     !regionMap.keys().next().value ||
     regionMapUpdated < Date.now() - 3600 * 1000
   ) {
-    // Fetch regions from Medusa. We can't use the JS client here because middleware is running on Edge and the client needs a Node environment.
-    const { regions } = await fetch(`${BACKEND_URL}/store/regions`, {
-      headers: {
-        "x-publishable-api-key": PUBLISHABLE_API_KEY!,
-      },
-      next: {
-        revalidate: 3600,
-        tags: [`regions-${cacheId}`],
-      },
-    }).then(async (response) => {
-      const json = await response.json()
+    let regions: HttpTypes.StoreRegion[] | undefined
 
-      if (!response.ok) {
-        throw new Error(json.message)
+    try {
+      // Fetch regions from Medusa. We can't use the JS client here because middleware is running on Edge and the client needs a Node environment.
+      ;({ regions } = await fetch(`${BACKEND_URL}/store/regions`, {
+        headers: {
+          "x-publishable-api-key": PUBLISHABLE_API_KEY!,
+        },
+        next: {
+          revalidate: 3600,
+          tags: [`regions-${cacheId}`],
+        },
+      }).then(async (response) => {
+        const json = await response.json()
+
+        if (!response.ok) {
+          throw new Error(json.message)
+        }
+
+        return json
+      }))
+    } catch (error) {
+      // Keep using the regions we have until the backend is back, so an outage doesn't break every page
+      if (regionMap.size) {
+        return regionMap
       }
 
-      return json
-    })
+      throw error
+    }
 
     if (!regions?.length) {
       throw new Error(
@@ -43,12 +54,14 @@ async function getRegionMap(cacheId: string) {
     }
 
     // Create a map of country codes to regions.
+    const newRegionMap = new Map<string, HttpTypes.StoreRegion>()
     regions.forEach((region: HttpTypes.StoreRegion) => {
       region.countries?.forEach((c) => {
-        regionMapCache.regionMap.set(c.iso_2 ?? "", region)
+        newRegionMap.set(c.iso_2 ?? "", region)
       })
     })
 
+    regionMapCache.regionMap = newRegionMap
     regionMapCache.regionMapUpdated = Date.now()
   }
 
@@ -120,7 +133,8 @@ export async function middleware(request: NextRequest) {
   const countryCode = regionMap && (await getCountryCode(request, regionMap))
 
   const urlHasCountryCode =
-    countryCode && request.nextUrl.pathname.split("/")[1].includes(countryCode)
+    countryCode &&
+    request.nextUrl.pathname.split("/")[1]?.toLowerCase() === countryCode
 
   const isRoot = request.nextUrl.pathname === "/" && countryCode && !cartId
 
@@ -138,8 +152,9 @@ export async function middleware(request: NextRequest) {
     return pageResponse
   }
 
-  // check if the url is a static asset
-  if (request.nextUrl.pathname.includes(".")) {
+  // check if the url is a static asset: a file name only, like /robots.txt.
+  // A "." in an earlier segment, like /old-page.html/store, is a page.
+  if (/\.[a-z0-9]+$/i.test(request.nextUrl.pathname)) {
     return NextResponse.next()
   }
 
@@ -166,6 +181,6 @@ export async function middleware(request: NextRequest) {
 
 export const config = {
   matcher: [
-    "/((?!api|ucp|buy|_next/static|_next/image|favicon.ico|images|assets|png|svg|jpg|jpeg|gif|webp).*)",
+    "/((?!api/|ucp/|buy/|\\.well-known/|_next/static|_next/image|favicon.ico|images/|assets/|.*\\.(?:png|svg|jpg|jpeg|gif|webp)$).*)",
   ],
 }

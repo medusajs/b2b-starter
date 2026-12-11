@@ -20,7 +20,7 @@ export async function generateMetadata(props: {
   return {
     title: "Medusa Next.js Starter Template",
     description:
-      "A performant frontend ecommerce starter template with Next.js 14 and Medusa.",
+      "A performant frontend ecommerce starter template with Next.js 16 and Medusa.",
     alternates: {
       canonical: `${origin}/${countryCode}`,
       languages: {

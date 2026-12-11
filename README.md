@@ -36,7 +36,7 @@
 
 # Medusa B2B Starter
 
-An official Medusa starter for B2B ecommerce, built with [Medusa](https://medusajs.com) and [Next.js 15](https://nextjs.org). It covers common business-to-business requirements out of the box and is designed to be customized and extended.
+An official Medusa starter for B2B ecommerce, built with [Medusa](https://medusajs.com) and [Next.js 16](https://nextjs.org). It covers common business-to-business requirements out of the box and is designed to be customized and extended.
 
 ## Features
 
@@ -142,7 +142,7 @@ pnpm dev
 ```text
 apps/
 ├── backend/      # Medusa v2 app: custom modules (company, quote, approval), API routes, workflows, admin extensions
-└── storefront/   # Next.js 15 App Router storefront
+└── storefront/   # Next.js 16 App Router storefront
 ```
 
 The repo is a pnpm workspace orchestrated by [Turborepo](https://turborepo.com). Root scripts (`dev`, `build`, `lint`, `test:integration:http`) run in each app.

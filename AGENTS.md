@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Medusa B2B Starter: a pnpm + Turborepo monorepo with a Medusa v2 backend (`apps/backend`) and a Next.js 15 storefront (`apps/storefront`). Adds companies, employees, spending limits, approvals, and quotes on top of Medusa commerce.
+Medusa B2B Starter: a pnpm + Turborepo monorepo with a Medusa v2 backend (`apps/backend`) and a Next.js 16 storefront (`apps/storefront`). Adds companies, employees, spending limits, approvals, and quotes on top of Medusa commerce.
 
 ## Before You Start
 
@@ -51,7 +51,7 @@ Run from the repo root unless noted. Root scripts fan out through Turborepo.
 │   │       ├── types/              # Shared types per domain
 │   │       ├── utils/
 │   │       └── workflows/          # approval/, company/, employee/, order/, quote/, hooks/ (core-flow hooks)
-│   └── storefront/                 # Next.js 15 App Router (@b2b-starter/storefront)
+│   └── storefront/                 # Next.js 16 App Router (@b2b-starter/storefront)
 │       └── src/
 │           ├── app/[countryCode]/  # (main) and (checkout) route groups
 │           ├── lib/

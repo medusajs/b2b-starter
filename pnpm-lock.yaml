@@ -13,8 +13,8 @@ importers:
   .:
     devDependencies:
       '@medusajs/eslint-plugin':
-        specifier: 2.24.0
-        version: 2.24.0(eslint@9.39.4(jiti@2.7.0))(typescript@6.0.3)
+        specifier: 2.24.1
+        version: 2.24.1(eslint@9.39.4(jiti@2.7.0))(typescript@6.0.3)
       eslint:
         specifier: ^9.13.0
         version: 9.39.4(jiti@2.7.0)
@@ -31,29 +31,29 @@ importers:
         specifier: 5.5.7
         version: 5.5.7(@sinclair/typebox@0.34.41)(ajv-formats@2.1.1(ajv@8.13.0))(ajv@8.13.0)(react-hook-form@7.92.0(@types/react@19.3.3)(react@19.3.1))(zod@4.6.7)
       '@medusajs/admin-sdk':
-        specifier: 2.24.0
-        version: 2.24.0
+        specifier: 2.24.1
+        version: 2.24.1
       '@medusajs/admin-shared':
-        specifier: 2.24.0
-        version: 2.24.0
+        specifier: 2.24.1
+        version: 2.24.1
       '@medusajs/cli':
-        specifier: 2.24.0
-        version: 2.24.0(@types/node@20.19.27)
+        specifier: 2.24.1
+        version: 2.24.1(@types/node@20.19.27)
       '@medusajs/dashboard':
-        specifier: 2.24.0
-        version: 2.24.0(@sinclair/typebox@0.34.41)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(ajv-formats@2.1.1(ajv@8.13.0))(ajv@8.13.0)(typescript@6.0.3)
+        specifier: 2.24.1
+        version: 2.24.1(@sinclair/typebox@0.34.41)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(ajv-formats@2.1.1(ajv@8.13.0))(ajv@8.13.0)(typescript@6.0.3)
       '@medusajs/framework':
-        specifier: 2.24.0
-        version: 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+        specifier: 2.24.1
+        version: 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
       '@medusajs/icons':
-        specifier: 2.24.0
-        version: 2.24.0(react@19.3.1)
+        specifier: 2.24.1
+        version: 2.24.1(react@19.3.1)
       '@medusajs/js-sdk':
-        specifier: 2.24.0
-        version: 2.24.0
+        specifier: 2.24.1
+        version: 2.24.1
       '@medusajs/medusa':
-        specifier: 2.24.0
-        version: 2.24.0(gb4rde2kilyhlxotarccbtpjpi)
+        specifier: 2.24.1
+        version: 2.24.1(2gal3qx7u2uw5yu6ig6qjb45j4)
       '@medusajs/ui':
         specifier: 4.3.0
         version: 4.3.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3)
@@ -77,11 +77,11 @@ importers:
         version: 4.6.7
     devDependencies:
       '@medusajs/test-utils':
-        specifier: 2.24.0
-        version: 2.24.0(@medusajs/core-flows@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)))(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(@medusajs/medusa@2.24.0)
+        specifier: 2.24.1
+        version: 2.24.1(@medusajs/core-flows@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)))(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(@medusajs/medusa@2.24.1)
       '@medusajs/ui-preset':
-        specifier: 2.24.0
-        version: 2.24.0(tailwindcss@4.3.5)
+        specifier: 2.24.1
+        version: 2.24.1(tailwindcss@4.3.5)
       '@swc/core':
         specifier: ^1.5.7
         version: 1.15.6(@swc/helpers@0.5.24)
@@ -134,17 +134,17 @@ importers:
         specifier: ^5.5.7
         version: 5.5.7(@sinclair/typebox@0.34.41)(ajv-formats@2.1.1(ajv@8.17.1))(ajv@8.17.1)(react-hook-form@7.68.0(react@19.3.1))(zod@4.6.7)
       '@medusajs/icons':
-        specifier: 2.24.0
-        version: 2.24.0(react@19.3.1)
+        specifier: 2.24.1
+        version: 2.24.1(react@19.3.1)
       '@medusajs/instantsearch-adapter':
-        specifier: 2.24.0
-        version: 2.24.0
+        specifier: 2.24.1
+        version: 2.24.1
       '@medusajs/js-sdk':
-        specifier: 2.24.0
-        version: 2.24.0
+        specifier: 2.24.1
+        version: 2.24.1
       '@medusajs/types':
-        specifier: 2.24.0
-        version: 2.24.0(express@5.3.0)(redis@6.3.1(@opentelemetry/api@1.10.0))(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@1.21.7)(terser@5.44.1)(yaml@2.9.0))
+        specifier: 2.24.1
+        version: 2.24.1(express@5.3.0)(redis@6.3.1(@opentelemetry/api@1.10.0))(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@1.21.7)(terser@5.44.1)(yaml@2.9.0))
       '@medusajs/ui':
         specifier: 4.3.0
         version: 4.3.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3)
@@ -216,8 +216,8 @@ importers:
         specifier: ^7.17.5
         version: 7.28.5
       '@medusajs/ui-preset':
-        specifier: 2.24.0
-        version: 2.24.0(tailwindcss@3.4.19(yaml@2.9.0))
+        specifier: 2.24.1
+        version: 2.24.1(tailwindcss@3.4.19(yaml@2.9.0))
       '@types/lodash':
         specifier: ^4.14.195
         version: 4.17.21
@@ -1687,119 +1687,119 @@ packages:
     engines: {node: '>=18'}
     hasBin: true
 
-  '@medusajs/admin-bundler@2.24.0':
-    resolution: {integrity: sha512-yW73UHQCnvLlxWa8oNKoIREUT27EQ4uH+1aIJP10cHvBcZgfwdQS3yXtOsvWQLbezbllNVgd4VdZ5r0cU4f9/w==}
+  '@medusajs/admin-bundler@2.24.1':
+    resolution: {integrity: sha512-0fDgDnpTpWiNrTpHkc20yP3uinZQ8A8N+036ZX7gjoNre3tYKtWtkkiMVulMnZiScgJlIKDNdBkaC6yz6GlpIg==}
     engines: {node: '>=22.22.0'}
 
-  '@medusajs/admin-sdk@2.24.0':
-    resolution: {integrity: sha512-YbVaEaeEk/2S7YrlFyUnj7fpIYxKka9BbYTx4nXsX5tMIqELFtoYLRlwkt4LPPvhgRXLl9fOXpblGfl3vBroqA==}
+  '@medusajs/admin-sdk@2.24.1':
+    resolution: {integrity: sha512-vGFL1ZDITRk+v+/jJgzdJx5qlnE3bMmHF9eW7sOKrWIBsGA16HGePIDHwMAI5TUP1Xxqr3cgQFg1kJ+iH2475g==}
 
-  '@medusajs/admin-shared@2.24.0':
-    resolution: {integrity: sha512-32Rb5bgRaARCVmq9fgwMvFhCnoXBHhC2UwU7UEGwtFoJNoH3PYP6Dy4U9muv19zijglGsGCQGLnWHxyO2E2YAg==}
+  '@medusajs/admin-shared@2.24.1':
+    resolution: {integrity: sha512-qWZK+7bdkon1uEoKGboNhqrQZNq6V2lp8/YBkBLn5iMbvmL3Y+cBUMvgQKQrG/kD+nAR/0HYcGDwDbqX4raenA==}
 
-  '@medusajs/admin-vite-plugin@2.24.0':
-    resolution: {integrity: sha512-AXO2veGw06ZiTz9K/jC3RDuYnlRKpHLgMnG2ShgkUAiNtnp7y1mnXFVE8pmcorK3mnAEnJm1JjrTPUagrF+1Ow==}
+  '@medusajs/admin-vite-plugin@2.24.1':
+    resolution: {integrity: sha512-h18cdYNypAU1ITD8hH1KFhKE2rayBgUosbhz37TWnIWrTacAGVjzH2xNQrHC2VmM7/MRys1rkTt9HOSBZ0gciw==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
       vite: ^5.4.21 || ^6.0.0 || ^7.0.0 || ^8.0.0
 
-  '@medusajs/analytics-local@2.24.0':
-    resolution: {integrity: sha512-81YtQxI1niYERAa9jolGSU6prCiD2A2UBWLbL2ORnt4csiTRTkQyNkKDRv5SmIUsIe/Uxe1s4fW0Kkmlt2pEHQ==}
+  '@medusajs/analytics-local@2.24.1':
+    resolution: {integrity: sha512-SfsXvO0VTEPdob3GH6LFvinyMssLzGK1o3XESysWj4fsyscINfjYuxcgBCCDdIRY79T1k7qjjtjhSkT9B6ghvw==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/analytics-posthog@2.24.0':
-    resolution: {integrity: sha512-YHsln4dLzheExi0D3t1hjgS8H5ZehQmgQ4svnjc0VwBMvNPrI0A5acmAGsl25arSmb42WWrFYSCPH34aTtvnxw==}
+  '@medusajs/analytics-posthog@2.24.1':
+    resolution: {integrity: sha512-UPwZTU3cwmEwuXC5UsX38wOaR3B30dxXmuSloWFRnvjOzOHlMBp+DUlf97JYdA142EVv8Tgv6V3FlzajYoujpA==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
       posthog-node: ^5.57.0
 
-  '@medusajs/analytics@2.24.0':
-    resolution: {integrity: sha512-EHq30U1ygeEh0iu/NAm0HoePRCRCEGqeC5CAaqFn6+bq+GYnapVTxoeVkMWgQoZbafnT9rrVjR/lB8Mol+5Ivw==}
+  '@medusajs/analytics@2.24.1':
+    resolution: {integrity: sha512-U7firSBFVuN+Hzpg3oJFF4wf8DlxYXBodLrWIH6/v1anLkWfa8K5yonsiKDpCfO4in5njCNwmYDLoJXr6MHakw==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/api-key@2.24.0':
-    resolution: {integrity: sha512-kRmYOn+4Xmwke2RJdFOpih/rtjtUFBOr9mCSfh5Qlof+Ir0AnZu7gHzpMyrd+GI1lRklvnlAEibwKE3b8qJM5g==}
+  '@medusajs/api-key@2.24.1':
+    resolution: {integrity: sha512-nQ42H4xEcV/tlfeQhMEFaVCfqjIoF9HvPlyxpSGfT345baBXpyqJpX1RylN+/8JFebXI5PiynKkfbN91bGVyjg==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/audit@2.24.0':
-    resolution: {integrity: sha512-+lymVvS+mW08oICoglCHzadTX27OQFnhHKBn+IExYfWgx2h5C3g/UHboqU5JGIZKMEBn2UgEEhYh/zNT2OsZGg==}
+  '@medusajs/audit@2.24.1':
+    resolution: {integrity: sha512-1yL85lAg/98f59Sqoi7IpHPSRRE1qoT21UqZ/TPMS+YBwd7brV4+y3UvCXHOqFrswOEpsW/uqC3IU52zyAk/kg==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/auth-emailpass@2.24.0':
-    resolution: {integrity: sha512-dgR42vV5boXxaE9yy8N7CMYHIo0WYcN25fV91C6z4UrC3vnXztGHma069pCAnLQNZyu9RxGqYek7dfKmi10qdA==}
+  '@medusajs/auth-emailpass@2.24.1':
+    resolution: {integrity: sha512-WLGWWVKUFd06/xOzcRlk7IGNJU+HaMupctCd/ZStukeMouYL51Yula/N+s3uCWca+tIV5CiKFUzybJUsz7w54w==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/auth-github@2.24.0':
-    resolution: {integrity: sha512-fY0JXy9q+6Fwcdg3uXYiwDd/sblydUL9ayGhGl7kdUaHY8MoeM8D/mqvCO2mgF4cjQyw4ZeuK7IOh06Ex82T2Q==}
+  '@medusajs/auth-github@2.24.1':
+    resolution: {integrity: sha512-s7JiIHZyJ89ZGh3kr8IUD7QFgfpuNqspC3jPpp1FvpaSi/HXnFttUuA6B+6ahIkmKgoYidnAsd0RKD8MFpaGgg==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/auth-google@2.24.0':
-    resolution: {integrity: sha512-FGJCc5POcUuKxmrkDxDlNPiUtakBgnhHm8QRjXjiL2drh7MrYILM2ZHFUD873WQv1HJwTjzRmyjIqAzd4X/wrw==}
+  '@medusajs/auth-google@2.24.1':
+    resolution: {integrity: sha512-a57xAhv3p6MSsqLTM/EEjVpYxTepUGa8mh/SwfdGqIBHaawAhYORGtB1wTDnKKsQHy8LI5vIszDmu9r5QSDEsA==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/auth-oidc@2.24.0':
-    resolution: {integrity: sha512-F6D+jxkX3g7OrAS1g1T6iSzF7FFfBTiLbqZnUgbU8Q/QtZVWTLRvM02ChTIoLDn3tOcgkFQvf+jNbTC9RfLPSg==}
+  '@medusajs/auth-oidc@2.24.1':
+    resolution: {integrity: sha512-Urs/g3wPNHu84MQJcS5Wap/H+ib+043MeUfYnIvD4zo0Mgjp2osb7mW3/LzfsrFtMNFVavPqsFgThfc38GkeWA==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/auth@2.24.0':
-    resolution: {integrity: sha512-MEA5FrXH7dsgI+7iyCmCqdFl8Y2Dho/ULZ9bwgY5t0hwj/fCbpC+yYZcjdeqANQLphjmr5q2X8Uh2PfmEGLHsA==}
+  '@medusajs/auth@2.24.1':
+    resolution: {integrity: sha512-lDyCRhn3pVDnVXRLDfsWvDvnn1Yf1hN6DXcJMAGc/BlRd1T0WWyez10h6xBDGikHdQwQpApZgQXarJcz5EA0JA==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/bundler@2.24.0':
-    resolution: {integrity: sha512-Km3dTyGvl1nszohoP61N/PnxVngU4WGARWo4NO9XJckwWlzsiGRPSxx4Uwn/sVIWDJQGmgFED9osETakGnnWdA==}
+  '@medusajs/bundler@2.24.1':
+    resolution: {integrity: sha512-3mV2SrkeBED822eGadr1Jt/UKmExAt90mx4YW6Uw3XkRZ5k68p6clp23tikxO0X0v0TZexk5Oda8ps/Z6DSebw==}
     engines: {node: '>=22.22.0'}
 
-  '@medusajs/cache-inmemory@2.24.0':
-    resolution: {integrity: sha512-l6iaQyKL9LHlfW5wVEbYqi+luirvdlBkYW1Q62ZcAyXh6ps0M+7ygipkHdYWPdOWNgD5XTeWehPPi8fS31Bu5A==}
+  '@medusajs/cache-inmemory@2.24.1':
+    resolution: {integrity: sha512-JvVuQIkxrZ5HRADDj/HqgwFI/PofRiJX2fdYO/k7uA9zXk79vnQx0T/iqhST1VA8/t46KWX1TQc/4qsq/y8i3Q==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/cache-redis@2.24.0':
-    resolution: {integrity: sha512-AM35pxai0nWva5TLSJrA8g4kWkZ+Za1IaP2RL+6Q4nyWLYR8nHaYWjMceGOWA8upW8ReBjZZbj5Cauq73nSBZA==}
+  '@medusajs/cache-redis@2.24.1':
+    resolution: {integrity: sha512-mLOfQKqK232JquHXBXrDw8leOBzP2dsevwSOP3MafKMhq69w9xctRZo9lFPaM5URnhb5+D5uciev38ZrDzppAw==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/caching-redis@2.24.0':
-    resolution: {integrity: sha512-hwNIPLDSWAnOgoJR38FNw3436rzyn1iX6/okEnM6A5/axkmEkmkViePVCDahbxCrXsqfsWHWX1sHUBs/3PKFvQ==}
+  '@medusajs/caching-redis@2.24.1':
+    resolution: {integrity: sha512-IOH47Cz1UuuKol5em6BnvQoG74oFDzghPdBZzlTdCnBTZSd2iLN3A899B99Q7qNLwUqVljruTNgvJiSoCpca0A==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/caching@2.24.0':
-    resolution: {integrity: sha512-/2CHmCZa36FJSDAQVmTMegWpHxgbBBDMZOqYYZBnnsBN7r1J7d1PdLiGj4nFFCv7+b13Y995YZmFkVmvGByk+g==}
+  '@medusajs/caching@2.24.1':
+    resolution: {integrity: sha512-rBM8GvZP5+haZcZ1OKr4YAfwJTJuxQdPTtprBxY1yOxTeosLBes06ZUoKYvF+i0ikKnfg3tAoYuASZZrwtUsdg==}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
       awilix: ^14.0.2
 
-  '@medusajs/cart@2.24.0':
-    resolution: {integrity: sha512-NSn5TJyDsICe0hu4kSPkXNKJ2SCPB3ZY8Ql0eKsFgY03SZI0VD0zIV+JsW7OZGl79qWv7SjicPdQ7D1rseqs0w==}
+  '@medusajs/cart@2.24.1':
+    resolution: {integrity: sha512-qSu7tVRPk8XENjxgNl283QsvZQbJXwI6wlXq6eElubKJvnUikNVH3frQXdR+krVJt4TdDDE4PUyQRAt8EpVMkQ==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/cli@2.24.0':
-    resolution: {integrity: sha512-LqBb5Q57bLUyfBv60VeYakOOyal3jvwtpwAT/iX2nzA/QLfqqYQZAB0shpKZ1u8zgaf6hHY7mtSCWBPYVT2q6g==}
+  '@medusajs/cli@2.24.1':
+    resolution: {integrity: sha512-YMbFAfnvmL9618ciGK3KYHDK1fk28BiElxy0UTC6NzqfVMYARUDYQNAXbM7SaARXdwt/HNMUt8MbF6p9Vl0/5Q==}
     engines: {node: '>=22.22.0'}
     hasBin: true
     peerDependencies:
@@ -1808,17 +1808,17 @@ packages:
       '@typescript/typescript6':
         optional: true
 
-  '@medusajs/cloud@2.24.0':
-    resolution: {integrity: sha512-oif22xKqOm2VA0BTP77MtYuMQz0sWLP3uU/PaVnP1FxCvlnXHSrB7vl9QemSK2Kge9if6o6FMshGRLY+srD40A==}
+  '@medusajs/cloud@2.24.1':
+    resolution: {integrity: sha512-QKraPZYmlhQpjRoWEE3sC27tqUUO+vSwdi4KCcCogQ9xfBAxc4vqb+XAo9uzcpfoay4RArJnzaFVWAhL3B2uoQ==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/admin-sdk': 2.24.0
-      '@medusajs/cli': 2.24.0
-      '@medusajs/dashboard': 2.24.0
-      '@medusajs/framework': 2.24.0
-      '@medusajs/icons': 2.24.0
-      '@medusajs/test-utils': 2.24.0
-      '@medusajs/ui': 4.3.3
+      '@medusajs/admin-sdk': 2.24.1
+      '@medusajs/cli': 2.24.1
+      '@medusajs/dashboard': 2.24.1
+      '@medusajs/framework': 2.24.1
+      '@medusajs/icons': 2.24.1
+      '@medusajs/test-utils': 2.24.1
+      '@medusajs/ui': 4.3.4
       react: ^19.3.1
       react-dom: ^19.3.1
       react-router-dom: ^6.30.4 || ^7.0.0
@@ -1842,43 +1842,43 @@ packages:
       react-router-dom:
         optional: true
 
-  '@medusajs/core-flows@2.24.0':
-    resolution: {integrity: sha512-pvE5qYhG6RGktp9PEgtYLv1hMrz0GYYvtiomcWg8+fsM224rzdvwM4nkgrNrEq6PcxhkMm1/rm+t88EMNl6F7A==}
+  '@medusajs/core-flows@2.24.1':
+    resolution: {integrity: sha512-CXk6qjU2Nxwz6vIhP/oGY++SDX+lHXke2XdTR2mYozKhjkDSmF8JCr9u0vd1am2vq7TI7NX8eM+k4p+Sts3Gew==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/currency@2.24.0':
-    resolution: {integrity: sha512-EZXVETso8W8/kr2tuqFUKm1j+LpfbKptSXgdNEs0XvTcjU96M2ZDlYE/tOYHeqAG9RNbyTcAxIA1lFwWlRhWIA==}
+  '@medusajs/currency@2.24.1':
+    resolution: {integrity: sha512-xep4WjbLf6oxJl8sA8xBT/wEqDcu5YPKaeuJwtbSf7ko9yTr7CqPKj8I3JTmP6fUg2F1xCjh0WbpVLqySslVgQ==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/customer@2.24.0':
-    resolution: {integrity: sha512-VdmtjF1U6UvuAMt8Du+/LcTWu7Q7GyrYMSLBi5DHKHUFenyyDmU0kL4jYTf9xqwD28xz1BUb+m9rHq1PIM8Bbw==}
+  '@medusajs/customer@2.24.1':
+    resolution: {integrity: sha512-suFJrc/XD5Sd/n7UHN+GTmwDRy5tKnFq4yMJO6pA67LQJMohVzSBVVtsK8XygIOrIfyzyHhrQIre6NC1VXKdmA==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/dashboard@2.24.0':
-    resolution: {integrity: sha512-AImwHlKk1b9OTurJnET/CzxPiaJOo9pn1b1BUkp0WK3BHmRnciJ6e3vmkLqsg2gz+WMBL1ltfgpFiqVg19H8VQ==}
+  '@medusajs/dashboard@2.24.1':
+    resolution: {integrity: sha512-xqZQGNKxJ24roblwQYprxZd4plxBDbP7dhypEl+qGj8eoHZwrrNNwTD136dpzUDcthwkbg2LR4FE2uYWxao82Q==}
     engines: {node: '>=22.22.0'}
 
-  '@medusajs/deps@2.24.0':
-    resolution: {integrity: sha512-tXro2DN+qZgCJKUSWV05vn8zk9ZeM/KFYHyU2fq5Qgl+K0/egAnoBMv4eXSqHygli/ycb7L2JhShIThHBkSLZQ==}
+  '@medusajs/deps@2.24.1':
+    resolution: {integrity: sha512-n7LY+nU8/WjwZGnRviQhDTBx7yCyj8kK59iEZ0W1tOUFmJ0qX3hJ8KHbZ8eyyDy4QN2voVxlVZXxlaMp1dqhfQ==}
     engines: {node: '>=22.22.0'}
 
-  '@medusajs/draft-order@2.24.0':
-    resolution: {integrity: sha512-NG9S9ZDqFq0mM4gt8DtP0C3pJ/Qu387IdOoTiSlqmMuD/8YDtjoakQ9OdPCbU1yRKfTJxF61BAk/zRZceT9urg==}
+  '@medusajs/draft-order@2.24.1':
+    resolution: {integrity: sha512-jYiqoUuUYLbXkOsL+ohWPlsWbibarcjWR/cXSDZCORKcaUhAeSRpWJj7GF926kQbrn4GirnitXvvQ0oi7JAPpw==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/admin-sdk': 2.24.0
-      '@medusajs/cli': 2.24.0
-      '@medusajs/dashboard': 2.24.0
-      '@medusajs/framework': 2.24.0
-      '@medusajs/icons': 2.24.0
-      '@medusajs/test-utils': 2.24.0
-      '@medusajs/ui': 4.3.3
+      '@medusajs/admin-sdk': 2.24.1
+      '@medusajs/cli': 2.24.1
+      '@medusajs/dashboard': 2.24.1
+      '@medusajs/framework': 2.24.1
+      '@medusajs/icons': 2.24.1
+      '@medusajs/test-utils': 2.24.1
+      '@medusajs/ui': 4.3.4
       react: ^19.3.1
       react-dom: ^19.3.1
       react-router-dom: ^6.30.4 || ^7.0.0
@@ -1902,120 +1902,120 @@ packages:
       react-router-dom:
         optional: true
 
-  '@medusajs/eslint-plugin@2.24.0':
-    resolution: {integrity: sha512-S9m3gcxJncrbom5h+fLXoRlxJ4tt6DgbJbzmNS/T3qIx2pFfkjuX/8U65532o8JrdBfKdvkC1pdz04PDs1WVkg==}
+  '@medusajs/eslint-plugin@2.24.1':
+    resolution: {integrity: sha512-nI65UiTHScDf48/USQ7J6CQUudfJLQMDh6Pg63F7zJVecBhLOzIqtTI4/O1YG1/sA2esuRluoYVvCBiIAy8OJQ==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
       typescript: '>=4.8.0'
 
-  '@medusajs/event-bus-local@2.24.0':
-    resolution: {integrity: sha512-7WE/6uJBSTAzESrSRD34zr1daR7je3zKSr7m1efBc8N5ZdbFP/QtB5MXbvrrzPgL1JKf3k+pjlCX+YZroi5rLQ==}
+  '@medusajs/event-bus-local@2.24.1':
+    resolution: {integrity: sha512-tzC5TgaapUCwUPXUE16AyfrpFcfdscN+R3jTQ2NKoE2IO4Q4IhEJHq8l/lwSnMH7SCtkOlZHtpbau/Ma6GgQzg==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/event-bus-redis@2.24.0':
-    resolution: {integrity: sha512-Y0Ta/jH65W+blzo9BasMDiwZ6gGc0hcsYLPmpcQyjLJhV/M6sAbXDNjFult7erMvAKw7E0KrhXigrEabxU42MA==}
+  '@medusajs/event-bus-redis@2.24.1':
+    resolution: {integrity: sha512-yLy09SInCdaB8kFzoxClfclPf8bsT7p05/zMF/4/gGSXFUAwiuEvAcIkuRb7HYVxs63bujHZGzWfl0cLI3pQfA==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/file-local@2.24.0':
-    resolution: {integrity: sha512-3+6K8rzVATBjvL4jEBkedwzZg3ydmZSrByjyiRKmLfOb0OadOdxuOSpRUCLT7uGrkMkaDgWzSqQxSRkl2LISeg==}
+  '@medusajs/file-local@2.24.1':
+    resolution: {integrity: sha512-5lcWK8MaJ2TRG6mSp0UG7Pq0YFNYTHaXaaPlVUSLfxsPodtgdOJ37JQlEV2UBBbR68Ci3yrlpo9NUfaIN92E5w==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/file-s3@2.24.0':
-    resolution: {integrity: sha512-ZqizE8RwS8Kql7v5LztoPv9HbZQt1yh0VTwGnrFddkyY++0TMF3PodPSTZNboyXmAnY6Dz91orBifRNNI19fnQ==}
+  '@medusajs/file-s3@2.24.1':
+    resolution: {integrity: sha512-rR6yhFYrPdadEu5nEd8T3TtMzJuoPunROplQ+R4Ybyra7dLP95JrH4cwqRXWFv3hxlOVssY9/hMDH70e3SMHYg==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/file@2.24.0':
-    resolution: {integrity: sha512-uYLFnB7f/N37rnRdUSZgL0cUr6bJQPWuZGlAM5kea0P+6ccDJAQj3auWmfhvyctZ6p/9aus9XiYmQXQeZh2zZQ==}
+  '@medusajs/file@2.24.1':
+    resolution: {integrity: sha512-JEfLOOxx8BQ+X/IEivL9FOOp1x+Upf2kYexZ2dHdcs85OJ8MR1Y4sjEA0t1+5GJ4xN3nOv+JvxyAFg0MrTgKCA==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/framework@2.24.0':
-    resolution: {integrity: sha512-wQzC8dHk3mQAqN8B3erQ10p+I/D87FN0GaH9dP2dK3CPYKoaTc2IJjicUrbOz5rgmSIo9alr1anvMBqTWOqsLQ==}
+  '@medusajs/framework@2.24.1':
+    resolution: {integrity: sha512-SvNdpl5fUIlX2Z7KJ8dG5H1XIcXRaGKt1gNHfwGmqpkeHn7WabSqIkgMoxcdqIP5em0DeALruEte94Ivo5+L7w==}
     engines: {node: '>=22.22.0'}
     hasBin: true
     peerDependencies:
-      '@medusajs/cli': 2.24.0
+      '@medusajs/cli': 2.24.1
 
-  '@medusajs/fulfillment-manual@2.24.0':
-    resolution: {integrity: sha512-V9WIeY/XnABU/y9g4tWzhfmuITNu430M8mvPWeVjIjghOZoIT9InHu8+Gg2odDV653XyCFNNc3QEh2XLAkIAuQ==}
+  '@medusajs/fulfillment-manual@2.24.1':
+    resolution: {integrity: sha512-1hY/M4y8LrLaXKYaGFYE748EDimpFDilD+fl4PJrOGpVopafWscF7VY40eXd4RbwuvyU1PWjjsxSgpa0CR85Jg==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/fulfillment@2.24.0':
-    resolution: {integrity: sha512-HAOKGTwA2By2/z02cEPTCvlclUZhNv2OLzkBzp+5tY/3u6qWK+eJlTU5FLOeIL76z4fbzRQTTeg4xjOScnT6Lg==}
+  '@medusajs/fulfillment@2.24.1':
+    resolution: {integrity: sha512-/VeiLnfNPOBL9Y5jwRkz8c2SP7qXHwmnpxUWcVChVoaFo0wNKu++RcU6WtY91CCQ5i6BI5cwqXl4hNBwqKK0Lw==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
   '@medusajs/icons@2.23.0':
     resolution: {integrity: sha512-j393Ef3fLggGGifoLUV82IOKYPQAxsPaUP4St5t9rzGVOVD56KQauDjm6qdz96gEmXnDjLtD92dNsogB7K3Icw==}
     peerDependencies:
       react: ^18.3.1 || ^19.0.0
 
-  '@medusajs/icons@2.24.0':
-    resolution: {integrity: sha512-hHyZETK0tITfNSLM0dR77KMXyMEXH0O6CeOnMd/FyJOERxiEt9m/JwRfc0oxxTHACoppR53iqwLB2hoRX893Vw==}
+  '@medusajs/icons@2.24.1':
+    resolution: {integrity: sha512-urO5Rtt6IAYQFI7Jf4xaX0vLZIAL5/93vu0m59k9qdyVd1ayrgBfZ+ndDcwMewZwsdh1uES2d58Lg0KLL209bw==}
     peerDependencies:
       react: ^18.3.1 || ^19.0.0
 
-  '@medusajs/index@2.24.0':
-    resolution: {integrity: sha512-NfgWfNlR3VUqFJ6zxnwCJ+Ywh3bRErr3IptHtEbLu4ypgx76vyA8GRoIUpIHViewTL5e3ZIDY6dxGMaDIYAUHA==}
+  '@medusajs/index@2.24.1':
+    resolution: {integrity: sha512-5qt5NXIT1ce4zOSlX9O0zo+xCNyjV5MJ4xPrRhIqY8IYW5NWvGdzx74USrcr59hl8pSOnpMKSvdRVuqvWvOh2Q==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/instantsearch-adapter@2.24.0':
-    resolution: {integrity: sha512-WoT+GukmO6mkK8WHILSXpBrrS+GrM/XmDefGn7qVo6Kg++J+mDmunNoHr918MujOZF0700ABx1dg4JXfYS3Kvw==}
+  '@medusajs/instantsearch-adapter@2.24.1':
+    resolution: {integrity: sha512-LicaoheqvPaCBWfMPxA/gxHPKSOP0GkRG1/EcEQ0qthH1noy4C/2ooVWDlkwG0KaIzmotXhhH0ESjrHBwV+02w==}
     engines: {node: '>=22.22.0'}
 
-  '@medusajs/inventory@2.24.0':
-    resolution: {integrity: sha512-7FvLZu22vB6tGJQlYBhzqtIGoRDJvkmqUqOSC7qPbpxZUkU1tDCQYiwdz1eOSf6PZg9jTG/DfHVMvyr77SVNdg==}
-    engines: {node: '>=22.22.0'}
-    peerDependencies:
-      '@medusajs/framework': 2.24.0
-
-  '@medusajs/js-sdk@2.24.0':
-    resolution: {integrity: sha512-3WeOKO+uzPNWIP8KT02E8XVqeBCWusXaMC3iaxFQwZQ8+IKYjWMC9HgAQN0h1DdjZIJtwPiG2OqMltS493mQbA==}
-    engines: {node: '>=22.22.0'}
-
-  '@medusajs/link-modules@2.24.0':
-    resolution: {integrity: sha512-q7wKrJAW8qfKNwr4Xp/rlnCllK6ahn9Ftp4wAiZzfo1Gh30VEfpJDOxGTtXY9Pc0rMJ0vycNBJ8p7oSDCjbuLQ==}
+  '@medusajs/inventory@2.24.1':
+    resolution: {integrity: sha512-qwfr0M2xCY6WyRJAM/Ouj8+n/P8uObpaECTJzFRMn/ytlVz3Fo/plwGwo6vxyhxxDFj6X0ZaB7QUhT5dy6+YlA==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/locking-postgres@2.24.0':
-    resolution: {integrity: sha512-gSt9w9YeKwgxkEY4Te2ZNR53pPCQtQF3FKAdH2uIKR2grXC7s07sA/Ft8BFavZP4pTWKc1ypu1VMhu9QMD8Ypg==}
+  '@medusajs/js-sdk@2.24.1':
+    resolution: {integrity: sha512-okAHIN8+EMgwaAnK2Y4/IYARKx87aCowuKQIuekaWJ/gapOj5WzC5Fv0oCvDNJ2mXmEpR1CS2WSBsYXaADbeaA==}
+    engines: {node: '>=22.22.0'}
+
+  '@medusajs/link-modules@2.24.1':
+    resolution: {integrity: sha512-UC5P4SJJsjiCbxjXef8BiqEvEdzazUntV/Mzhtm5Twvpz43H/CeQUKp6IXNfFmOCYlQkVrZPHdXU2fEcscUpYQ==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/locking-redis@2.24.0':
-    resolution: {integrity: sha512-M9OX2ET/CQxwPgmtQu1+VDcCNNr4IePMOIIdMg2fH9Mwy8ZbnAQmTE+hoOldjXHkSa17jnoxUtZWGGv7B+B1tg==}
+  '@medusajs/locking-postgres@2.24.1':
+    resolution: {integrity: sha512-ZVfgWGOKLgZhmwcAiyD2/ASTWbHaI1Yty2lWXOkXl8xXSbN9xrZ6zq0EjaDV+17C4BjjZPytSjXv8/IzXVHxCA==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/locking@2.24.0':
-    resolution: {integrity: sha512-xnONJn/afe11QqqdMyvqM19QcM+y/iAPPauc41l5uwU+AqVVBnpclTwnnqQYGmRFRJ9XondWSEmBcTEeuOvK5A==}
-    peerDependencies:
-      '@medusajs/framework': 2.24.0
-
-  '@medusajs/medusa@2.24.0':
-    resolution: {integrity: sha512-OPFWYkSGBruEUQwt6qMGqp4fEGKaZQp3VyAWaftyfCP8Ek5+fYTmfnZyLJzlP/i5ptriduGsGfnDwdUYbtTNmw==}
+  '@medusajs/locking-redis@2.24.1':
+    resolution: {integrity: sha512-X/KCAn2rj49JdAPAaFjdKhylD4nbHFxBVKm8vX4xWer674I/91yg8JwJN8WXAtVG5AjK+NxgdZ66u6xla/kkag==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
+
+  '@medusajs/locking@2.24.1':
+    resolution: {integrity: sha512-8hQcQ9TkSMLSuHlonTDOGd+diKstqZPoy2fgg7wznFhu+6/UQkY8vYfQTDlNN0XMmtRtnxEIK70bhNWd8FD0zQ==}
+    peerDependencies:
+      '@medusajs/framework': 2.24.1
+
+  '@medusajs/medusa@2.24.1':
+    resolution: {integrity: sha512-z86pM/UkiaAJXcrfbgdT2K+Xgi8NUd3UxL7H8thBY4mPkIFde37NlL9eiAYd4XcWXidxCiFnBWWjkgMINl7oiA==}
+    engines: {node: '>=22.22.0'}
+    peerDependencies:
+      '@medusajs/framework': 2.24.1
       '@swc/core': ^1.7.28
       posthog-node: ^5.57.0
       react-dom: ^19.3.1
@@ -2030,161 +2030,161 @@ packages:
       yalc:
         optional: true
 
-  '@medusajs/modules-sdk@2.24.0':
-    resolution: {integrity: sha512-fbQKmOrq3wxcvIBxUnS2YgrPzjkm3huO/Yn9FDKgtWALAOjsNm97MXatfUc0mv6qdmSE2lVyuTgnnDAZxuIzIA==}
+  '@medusajs/modules-sdk@2.24.1':
+    resolution: {integrity: sha512-s7w73CwGUli/wySN/XDownYH6+nBc3nsrAlqngHqDZaRnyt5rAI0bY1h/OdpRpqOInSUYOEZxfqFbgBsyKX9vg==}
     engines: {node: '>=22.22.0'}
 
-  '@medusajs/notification-local@2.24.0':
-    resolution: {integrity: sha512-7e8ykv+/4yFoEr3wQccXQc1tbuuCJ3+oGpR0f9yAvtGV9cjz80jY5QY7vI5SX9cgjDtjHQYiw7WEdLf4uwXoJg==}
+  '@medusajs/notification-local@2.24.1':
+    resolution: {integrity: sha512-r6LWzbPUFLNYLqws8yC66gvaNLzUQNzrkInCPfSRVyp5cPPgkCpI3k8Q8dExr1WWuOleJuzhguh1Mj1Q+KChqQ==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/notification-sendgrid@2.24.0':
-    resolution: {integrity: sha512-sHm78IpRgGsMtVHe2U4TzhY73zfU2jPa4Qq1z23o32kTru3ct9rCoYcM8CxatNxLr10Xl4ioDukaz7CB/QCjVw==}
+  '@medusajs/notification-sendgrid@2.24.1':
+    resolution: {integrity: sha512-UHngZmRbX24s2LFEkHHCEm/CIUxTGEzPeWd631xGyYMA1HB1xJbP1bLrT/vQAmTqWekh1Y30+BA9ObXVyZovBA==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/notification@2.24.0':
-    resolution: {integrity: sha512-OIDVPymxLuIpg5wFJ1+gwIUIv345vWr+zrmCnNJLMirm0et49VjC8ogPvRpyxdcptMgfD41429y7RHX+LI1dOw==}
+  '@medusajs/notification@2.24.1':
+    resolution: {integrity: sha512-seWgB0OuxB+KyAS5tYOWTPEv/JZHI6Md7aBVJL5pJn7e0rcMcuuOOejZC0MdfqcUyhk1DbAca8CCP3kA+R8TLg==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/oidc@2.24.0':
-    resolution: {integrity: sha512-R/4OksQf8m9sLSaDX5KF6XEKJOhP4RZlKBTCkhCGA5pRpE2XwqI27pOHzTaIoQjbtO58l40pY8kMkmZUOsXcHA==}
+  '@medusajs/oidc@2.24.1':
+    resolution: {integrity: sha512-qlALg9bufTTZLzvpSD8nfkwsDSGth0WtNtoxMYtGFTb6jESmMkPuMuRPsz0loPcLIchVjt4jTeQIc0Japn7w+Q==}
     engines: {node: '>=22.22.0'}
 
-  '@medusajs/orchestration@2.24.0':
-    resolution: {integrity: sha512-MiYz3R5cKRHK8MboAZmfidMnLK8n3plagEmEIjco9EvVyeKENaIYkSigVsFhNkxif7VrnhAHttRZ0tSq9k+9JA==}
+  '@medusajs/orchestration@2.24.1':
+    resolution: {integrity: sha512-ztAVzjZyJhJtuT2ynKgldZAN+EqI8J9HGdjIwYX6G4DOSV30R4kiNbWxw7FQb2lOIcMaXd66ZeWpFtI4OiorIw==}
     engines: {node: '>=22.22.0'}
 
-  '@medusajs/order@2.24.0':
-    resolution: {integrity: sha512-IIG1fM2wErvbeDQeKmeRoE6KwVYTHrI/KqeCqB5wjI9LHXiFA28jZBikbnsDEnWBqo4w0Km78LstXJBtLf3zeA==}
-    engines: {node: '>=22.22.0'}
-    peerDependencies:
-      '@medusajs/framework': 2.24.0
-
-  '@medusajs/payment-adyen@2.24.0':
-    resolution: {integrity: sha512-QeW5J/oohlx3e0er2Laz7coBe5LElktUJurj+wnW3xqE49EiypIAQ88VwYd7LFmoMYaKTgJKF69W7nIVq/UEYA==}
+  '@medusajs/order@2.24.1':
+    resolution: {integrity: sha512-1lLHleKS8T5DZ3dCWa88vNc/I3Wk68W2KVM40erFpxmxyUTwhwfB4Gb2BrqCtOKrV08GCarYm8EzNdvJjetNLA==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/payment-stripe@2.24.0':
-    resolution: {integrity: sha512-dkFoW+c6s5BLXT93fPaqXULfW9j0cZkjIYQgC+YZOwxal5XhQcVIKNpZwYLWDZLY8evMUWp4d8K8e77txJpZOw==}
+  '@medusajs/payment-adyen@2.24.1':
+    resolution: {integrity: sha512-rsNCpMeG0Nbf/qoLpFsZm/bD2buNwUp0IvzfF+4q32+UqaUVtl/ZsR9a3qEHIa0a0vRpJkAGnt18Yc5LJvXk2g==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/payment@2.24.0':
-    resolution: {integrity: sha512-eZgJzPKSnq3Cfbt63afoG6GiWimDscBR8o4jkCIW0DsmbpNKg2V4OJhYYTa7r73ZMo5+rVHu4L52NmEAAhiSmw==}
+  '@medusajs/payment-stripe@2.24.1':
+    resolution: {integrity: sha512-poXV8PNhxgAtrn11p+lMGSfAoGSCtY4ybxn27gGLZ5BhxT7l1CEQk2kFmXGewloLIapawf9Cx3I00iS7IuMCiQ==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/pricing@2.24.0':
-    resolution: {integrity: sha512-aAGSI3MuFkWdmdTB+7hOxWYjR6eAHMacieInCahIjcC2rF30JrLSXtksUrp4yZygIH4Z9DsAZw2rkKjzU3IQ7g==}
+  '@medusajs/payment@2.24.1':
+    resolution: {integrity: sha512-kXDJqYoneRHHgLlLxsnPs5OpcqFZwwQOGgVdVXvrLewjjwMb4IwW1Q5pbbLLoJi0IuGuGc5+BJWIc1RpA+jaQg==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/product@2.24.0':
-    resolution: {integrity: sha512-gWxApdHVlMl0+uX9rXm/C3TVJM1W6mHZTXpNfagAUurefSo8hjYWjmAJjT8l8O1UexaFbvL74oOJU+z6FStmiA==}
+  '@medusajs/pricing@2.24.1':
+    resolution: {integrity: sha512-lEUHlhRq2XddWwhd4AQgpn05I4975orXCaAyzrNexmGvyPmSLnOAolhqWZiWDxHkAchUsqu5VmH1q7Sh5roOdA==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/promotion@2.24.0':
-    resolution: {integrity: sha512-i5pzC0q5kN8a0aG3Zr8wnj7FAUy4aU/xLJPMwQ+0ootO54EbdMM8IHTHCKZcbbGQR9AoTVs6svfEPihNZV78yQ==}
+  '@medusajs/product@2.24.1':
+    resolution: {integrity: sha512-d7cpshqWowBs8WATFCYqOByl1nbZ9nu3SVv7+JAN4I61FAFnkOYUGMKtIAdUza3NX0tuUidOCi26eS1/75HQ0A==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/query@2.24.0':
-    resolution: {integrity: sha512-Aa6WsV0blx/bDnnkeiERekg5hagTkllaAbB4FH57nIC9VPfnVo27zGfSjhoYWqiEjaGgpDu1DdcNzlGE4KFThQ==}
-    engines: {node: '>=22.22.0'}
-
-  '@medusajs/rbac@2.24.0':
-    resolution: {integrity: sha512-aWnIiC1AbwX3Gv1zfCcmr8UgIvJQB0pWbKNRjTpQ0Yh6hJtW74ROWIdCM2gHM7K4mqTMSy/s/QgTQyCxq6R9SQ==}
+  '@medusajs/promotion@2.24.1':
+    resolution: {integrity: sha512-zfAJJc7d6p5WiqJ3o9IumcKKo1XPqEbkBwEuqzi3zk4ta0UQZnmuorPx2E6c0ZT2vY5FYkn41D2GFmTD5a4l6Q==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/region@2.24.0':
-    resolution: {integrity: sha512-zXUDVGHM12SUh4dSU3jdFJCP49E0FLpUuL20tudAdu5xyc5xIGr/vx0DhpxxU8lL/+l0aWouo5qHQ1U7yfQriA==}
+  '@medusajs/query@2.24.1':
+    resolution: {integrity: sha512-lZd+IxiqG32Kq3UMOLbbpqd1G4Hj66o67VvzE9wyD+R/yrukMLhr1Mcdtl6b4UD3zJIAuOcQsenUVqfJOWyriw==}
+    engines: {node: '>=22.22.0'}
+
+  '@medusajs/rbac@2.24.1':
+    resolution: {integrity: sha512-ouPzbQGseqOpjwjlpxP2NaFY1nIvSI4GFShA5qzA8zp/4Jr6Hr+nroC/n8JynHLoehV9GtW5lIPy9L4xGFIHGw==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/sales-channel@2.24.0':
-    resolution: {integrity: sha512-StHKjg7hjE3/iD/aFDKGHAWhlsxv5986OVHAZxePnnrDXOurqeQfKX59jjWNszASLx30tXYA637fmaWDHvW4mA==}
+  '@medusajs/region@2.24.1':
+    resolution: {integrity: sha512-dIFD9CkNW62ZfyqQuSkAYqNJ3PF0aGmd1IAzuL28s98BVio8G/5g04oTR8Zt/w9FB4URHZbR+UxvqsobGvOyeQ==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/search-postgres@2.24.0':
-    resolution: {integrity: sha512-IkmsLB+ZUqU2rBBIpqIJ+j3Zv6DclXu8ZJj7cmpr9I8v0FK3meBWjkbfEZtnZxai4kLpB4PIxCAC/UbLxDlWmw==}
+  '@medusajs/sales-channel@2.24.1':
+    resolution: {integrity: sha512-+wzEX9rg1R5d6Ux2QLlBqt7piF2nkCti+rMFWAgyuzCuk9h6ZfqzudcrLlhjX6GHsBphQhsph/1stDoIV0TuZA==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/search@2.24.0':
-    resolution: {integrity: sha512-1rxBkfQvjgiVO73/0HxFoD9t9rBT0f0KSZYndTtPaTVS74GgimRZtdtxnxolN0OlTfzhEaLyigSKfSh+RMDPIQ==}
+  '@medusajs/search-postgres@2.24.1':
+    resolution: {integrity: sha512-UqWIpAr8tAQq7IQVE7A+L17+/X/ln0mnZXhxWK6f/untSbKJLBci13B9m5Bu0jHbQ5fpH45fLs/MNJB8KqvgrA==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/settings@2.24.0':
-    resolution: {integrity: sha512-xGp/3X6PNmQBBPF3W7r3MfWpcQIhtppW4wzMvzvOcycxR7OXiy2H+LlUpEv1rMIW32GKSqdAv0+DM2C8zU3KAQ==}
+  '@medusajs/search@2.24.1':
+    resolution: {integrity: sha512-01TgIp6HRWkMhaKOQI6B1bdIgZgoHEpq8V+GkWX9OuTatbPbr6qcXXpHMPOIvKLfk4eQBfYvviPxOR4uEwQOrw==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/stock-location@2.24.0':
-    resolution: {integrity: sha512-zdH1RZ7035aCq5C7H1WFaoNl6ibG0yrIYjUwKuMsSmGz1Du1gFbQv8HwDJ+tANi6lBlMNODUVpM1mJ32RjgHmw==}
+  '@medusajs/settings@2.24.1':
+    resolution: {integrity: sha512-9Xzk0t50/Xxe99o1aIA2hOi4gwc0ybeOl3vl0EQvthU+MrmqPRN6ilMchY2Yg0dIDVgaRWUmPIH2u0WWJ3/Ulw==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/store@2.24.0':
-    resolution: {integrity: sha512-vUF+VsM0TtDB1kWJKK4yubmCo2smzjOyQoEkZ7d/SiYAssgFtfdV9Q3wBUr2PMIe2iJrs4nhSnXnHs80oeGKiA==}
+  '@medusajs/stock-location@2.24.1':
+    resolution: {integrity: sha512-vgDWP5IOZK3+hGy0tBsW/ogNvxm9hJXOb+Yph43IJ2g5GB43Pv3ozSisxxBEX6Ay9Pjvi8JxCygb+U73TSQ6dQ==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/tax@2.24.0':
-    resolution: {integrity: sha512-TmgskXkfTTeFyK/e6TJQ7GVeZdXSiCiZsWGvTblAqUJHzz0GPTBpQvmyqVY5dCYOhmOwzAOK482cruY00xQcyQ==}
+  '@medusajs/store@2.24.1':
+    resolution: {integrity: sha512-BbWLWspnECErig+BsnfPllNWoGmYPYuKM5+2Vqxgk9gIfmnCpADo5pndVc+YLb4FC3GSDInuFasYx3WpAvpL3Q==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/telemetry@2.24.0':
-    resolution: {integrity: sha512-evRP8KgSGuomx5ZrBYHuODc6rtDt9U6qW2VPsAMlSYF1PZecpu/ESK7hGNlz9TdPSDpvGambOTVLYHTV8+9PyA==}
-    engines: {node: '>=22.22.0'}
-
-  '@medusajs/test-utils@2.24.0':
-    resolution: {integrity: sha512-WZmo8ldDc23pow9RNj5Fdeu/VPiE6kzjK0ukIr0N2ZhqnHXcfpUarhec7ypFoMFfWMPq+IN59ZOLh3s7tUcIZg==}
+  '@medusajs/tax@2.24.1':
+    resolution: {integrity: sha512-p8u8Ov1PKIG2zvdcFsZKHrvC/8+qhvYd90DHYjH8J8YQ6g8WppoFHrYzxmacnhxjpdOqwF273sfLMx6zMFH9UA==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/core-flows': 2.24.0
-      '@medusajs/framework': 2.24.0
-      '@medusajs/medusa': 2.24.0
+      '@medusajs/framework': 2.24.1
+
+  '@medusajs/telemetry@2.24.1':
+    resolution: {integrity: sha512-0TAWUqkAOgsjPNpkoxInFZd/r3Dq/iyJHFLydhUJBOifAE/gsfpQzXrauRXHPnCCPQNQ1/mW7b/TFHqIaO1uvQ==}
+    engines: {node: '>=22.22.0'}
+
+  '@medusajs/test-utils@2.24.1':
+    resolution: {integrity: sha512-WaEpNr5045INNCbFPYWjW14oDWcUbpJeKHh5ofkfgi9H3kLThhpWrr7zujlxKgX62B7iGEnzO8REMAM6LUGc8w==}
+    engines: {node: '>=22.22.0'}
+    peerDependencies:
+      '@medusajs/core-flows': 2.24.1
+      '@medusajs/framework': 2.24.1
+      '@medusajs/medusa': 2.24.1
     peerDependenciesMeta:
       '@medusajs/core-flows':
         optional: true
       '@medusajs/medusa':
         optional: true
 
-  '@medusajs/translation@2.24.0':
-    resolution: {integrity: sha512-UbliyncAPIf+D2U094xmhiqw2tnZkI89+w+kEpsPCjBsGDrFm2bD0cRdb+AL5K2ktM/FRYPxJj1tOWz92X8XRw==}
+  '@medusajs/translation@2.24.1':
+    resolution: {integrity: sha512-2Mq25x8Drite0RVZ4e/jfCfstPDMI7zRo0FuTHPNZkP/+XitaglvnElM0CFsdLux3iH0y10B5I6tpKD2r8gIBQ==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/types@2.24.0':
-    resolution: {integrity: sha512-+q2ncRe1f3DIqEqG85/XZ8X3pHBf3gzmKsiqx0+RB/zutqsxRcSlW326C/6Aev824rmaz9J/FFVkYTMZMs0z7Q==}
+  '@medusajs/types@2.24.1':
+    resolution: {integrity: sha512-eiWzSI0ON6x2Twm8F4D7HyLtO+9Z09kkVNpZQaV4knWGg9I5NwSQqZEplH+5E0rGWIplyrjQqY7nJftptto3Tg==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
       express: ^5.3.0
@@ -2198,8 +2198,8 @@ packages:
       vite:
         optional: true
 
-  '@medusajs/ui-preset@2.24.0':
-    resolution: {integrity: sha512-P5RgJe+JnsOeaAqA3hTQWtxB+du0R9kQ/BWZVy7uJ6ESpLxPrzHH3UEZSYfQcgrbNuo96rKqxqrGwGeRsoHg0Q==}
+  '@medusajs/ui-preset@2.24.1':
+    resolution: {integrity: sha512-Ws1HMVUZ7YpoPNCidhVL34NG53rDQWN3AEfItdbGLaqBDGMymRGYoDhvVj3JKbW7uiP2atEky77doxMwMfJa4g==}
     peerDependencies:
       tailwindcss: ^3.4.3 || ^4.0.0
 
@@ -2209,38 +2209,38 @@ packages:
       react: ^19.3.1
       react-dom: ^19.3.1
 
-  '@medusajs/ui@4.3.3':
-    resolution: {integrity: sha512-OxIZ4ze6qvbedSL07Ad0cmwpHpLmmCsguPFSS1vOOBVCUbEV5Bf9zr5a2QgiHLBJx9YlTE5P6u0iKMsNtKbjTQ==}
+  '@medusajs/ui@4.3.4':
+    resolution: {integrity: sha512-rPrkS14Act/KCh/grdHeMZBLSzoZD5Qp1uU5HHjk8OAR5YuAVjYMOKfqkjpwYgdgBnjn3TKoG155s+6P5HVZdQ==}
     peerDependencies:
       react: ^19.3.1
       react-dom: ^19.3.1
 
-  '@medusajs/user@2.24.0':
-    resolution: {integrity: sha512-iVFy0bhBox9ZdSScaWQNxHqAlVXWnQWpVhsfftY8GPQiBJ8Lmwoj0mzWSMPiujqpwhEapK/hlrFVJ9qPUKtJIA==}
+  '@medusajs/user@2.24.1':
+    resolution: {integrity: sha512-GU7qbFKeKeVBxPCmZ4nb05N4hit5Jl2B6OY50DXs0fByjlFoHhElIKET6/Lfmn1ulvjSSw4UwmnSTE+T8n6x0Q==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/utils@2.24.0':
-    resolution: {integrity: sha512-JNSjt8AOPg3F60vyjtABncKL69DIKMz6B2J6JReZ2GzMo7JaOEB08EnTe0YqJ9huWUL7OMeemJbMK3qTCZ6Bdg==}
+  '@medusajs/utils@2.24.1':
+    resolution: {integrity: sha512-Uz+iQJUW34zpSvuBapk/4IbgUBIsSbvjw4FRK+d5Q4DDZ3IiizbqQ6lv4H7RfeLvdS+cryfZazJYY1Igg1r9RA==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
       express: ^5.3.0
 
-  '@medusajs/workflow-engine-inmemory@2.24.0':
-    resolution: {integrity: sha512-UQt7alhUDg6kAMsDVQHhWbiFf9qhl8NoL+iy+n4U6J2l+xqCdjZU35gpZrv4rYuP9nXJsDIDm8EtR1y6kjVtIg==}
+  '@medusajs/workflow-engine-inmemory@2.24.1':
+    resolution: {integrity: sha512-5H488fpBqSFJbukMaJf9SUef2eS5AMetUHRATELBgMfmXYBvhSDvznDUIEMrRElBlmflicTNKqnz/8flq91d2A==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/workflow-engine-redis@2.24.0':
-    resolution: {integrity: sha512-ckIUDxGTNWIxhQ9cgDwox5MZmHFQEThsh5lly5kOs5BzYceUCvAqiYXIobSIzRVFQgCEClx3rEBq7d2mku9wEQ==}
+  '@medusajs/workflow-engine-redis@2.24.1':
+    resolution: {integrity: sha512-qd/PTRq4cTySp+aGpecQMWCycUZ+Jpf3f5DXTr+V70jyjHySbz7yFb9jEXbHoDiQCkjoNbbknjWAXORnkuPT/A==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
-      '@medusajs/framework': 2.24.0
+      '@medusajs/framework': 2.24.1
 
-  '@medusajs/workflows-sdk@2.24.0':
-    resolution: {integrity: sha512-Jy1TM7yIl7GH7/4rgvCniY3XUAO5fSNE5V8nQLZQ2zhRtwIwQnJhRlTsT0PRaCkIkVAfVRLc2XOjI/E0ye34Qg==}
+  '@medusajs/workflows-sdk@2.24.1':
+    resolution: {integrity: sha512-rZyxb1PanNrAmzgzxzWpEc4aiwZBxLqAPoNHK62KrQ0meVMVZAfOKmwS73dySda65fjDoLspY3h1UBkEPSlgZA==}
     engines: {node: '>=22.22.0'}
 
   '@mikro-orm/cli@6.6.17':
@@ -8469,10 +8469,6 @@ packages:
     resolution: {integrity: sha512-YBGpG4bWsHoPvofT6y/5iqulfXIiIErl5B0LdtHT1mGXDFTAhhRrbUpTvBgYbovr+3cKblya2WAOcpoy90XguA==}
     engines: {node: '>=16'}
 
-  tinyglobby@0.2.15:
-    resolution: {integrity: sha512-j2Zq4NyQYG5XMST4cbs02Ak8iJUdxRM0XI5QyxXuZOzKOINmWurp3smXu3y5wDcJrptwpSjgXHzIQxR0omXljQ==}
-    engines: {node: '>=12.0.0'}
-
   tinyglobby@0.2.17:
     resolution: {integrity: sha512-wXR/dYpcqKmfWpEdZjiKJOwCNFndD0DMnrW/cYjVGttEkBfVgcLFHoNrlj47mjOVic9yyNu65alsgF4NQyTa2g==}
     engines: {node: '>=12.0.0'}
@@ -10560,12 +10556,12 @@ snapshots:
       - encoding
       - supports-color
 
-  '@medusajs/admin-bundler@2.24.0(@sinclair/typebox@0.34.41)(@types/node@20.19.27)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(ajv-formats@2.1.1(ajv@8.13.0))(ajv@8.13.0)(esbuild@0.28.2)(jiti@2.7.0)(picomatch@4.0.7)(terser@5.44.1)(typescript@6.0.3)(yaml@2.9.0)':
+  '@medusajs/admin-bundler@2.24.1(@sinclair/typebox@0.34.41)(@types/node@20.19.27)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(ajv-formats@2.1.1(ajv@8.13.0))(ajv@8.13.0)(esbuild@0.28.2)(jiti@2.7.0)(picomatch@4.0.7)(terser@5.44.1)(typescript@6.0.3)(yaml@2.9.0)':
     dependencies:
-      '@medusajs/admin-shared': 2.24.0
-      '@medusajs/admin-vite-plugin': 2.24.0(picomatch@4.0.7)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))
-      '@medusajs/dashboard': 2.24.0(@sinclair/typebox@0.34.41)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(ajv-formats@2.1.1(ajv@8.13.0))(ajv@8.13.0)(typescript@6.0.3)
-      '@medusajs/ui-preset': 2.24.0(tailwindcss@4.3.5)
+      '@medusajs/admin-shared': 2.24.1
+      '@medusajs/admin-vite-plugin': 2.24.1(picomatch@4.0.7)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))
+      '@medusajs/dashboard': 2.24.1(@sinclair/typebox@0.34.41)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(ajv-formats@2.1.1(ajv@8.13.0))(ajv@8.13.0)(typescript@6.0.3)
+      '@medusajs/ui-preset': 2.24.1(tailwindcss@4.3.5)
       '@tailwindcss/vite': 4.3.5(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))
       '@vitejs/plugin-react': 6.3.0(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))
       compression: 1.8.2
@@ -10621,19 +10617,19 @@ snapshots:
       - yaml
       - yup
 
-  '@medusajs/admin-sdk@2.24.0':
+  '@medusajs/admin-sdk@2.24.1':
     dependencies:
-      '@medusajs/admin-shared': 2.24.0
+      '@medusajs/admin-shared': 2.24.1
       zod: 4.6.7
 
-  '@medusajs/admin-shared@2.24.0': {}
+  '@medusajs/admin-shared@2.24.1': {}
 
-  '@medusajs/admin-vite-plugin@2.24.0(picomatch@4.0.7)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))':
+  '@medusajs/admin-vite-plugin@2.24.1(picomatch@4.0.7)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))':
     dependencies:
       '@babel/parser': 8.0.10
       '@babel/traverse': 8.0.10
       '@babel/types': 8.0.10
-      '@medusajs/admin-shared': 2.24.0
+      '@medusajs/admin-shared': 2.24.1
       fdir: 6.5.0(picomatch@4.0.7)
       magic-string: 1.4.3
       outdent: 0.8.0
@@ -10642,55 +10638,55 @@ snapshots:
     transitivePeerDependencies:
       - picomatch
 
-  '@medusajs/analytics-local@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/analytics-local@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
 
-  '@medusajs/analytics-posthog@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(posthog-node@5.17.4)':
+  '@medusajs/analytics-posthog@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(posthog-node@5.17.4)':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
       posthog-node: 5.17.4
 
-  '@medusajs/analytics@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/analytics@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
 
-  '@medusajs/api-key@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/api-key@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
 
-  '@medusajs/audit@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/audit@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
-      '@medusajs/oidc': 2.24.0
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/oidc': 2.24.1
 
-  '@medusajs/auth-emailpass@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/auth-emailpass@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
       scrypt-kdf: 4.0.0
 
-  '@medusajs/auth-github@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/auth-github@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
 
-  '@medusajs/auth-google@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/auth-google@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
       jsonwebtoken: 9.0.3
       jwks-rsa: 4.1.0
     transitivePeerDependencies:
       - supports-color
 
-  '@medusajs/auth-oidc@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/auth-oidc@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
       oauth4webapi: 3.8.8
       openid-client: 6.8.9
 
-  '@medusajs/auth@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/auth@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
-      '@medusajs/oidc': 2.24.0
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/oidc': 2.24.1
       '@otplib/core': 13.5.0
       '@otplib/plugin-crypto-node': 13.5.0
       '@otplib/totp': 13.5.0
@@ -10701,7 +10697,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@medusajs/bundler@2.24.0':
+  '@medusajs/bundler@2.24.1':
     dependencies:
       '@vercel/nft': 1.11.18
       esbuild: 0.28.2
@@ -10710,42 +10706,42 @@ snapshots:
       - rollup
       - supports-color
 
-  '@medusajs/cache-inmemory@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/cache-inmemory@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
 
-  '@medusajs/cache-redis@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/cache-redis@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
       ioredis: 6.0.0
     transitivePeerDependencies:
       - supports-color
 
-  '@medusajs/caching-redis@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/caching-redis@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
       ioredis: 6.0.0
       xxhash-wasm: 1.1.0
     transitivePeerDependencies:
       - supports-color
 
-  '@medusajs/caching@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(awilix@14.0.2)':
+  '@medusajs/caching@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(awilix@14.0.2)':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
       awilix: 14.0.2
       fast-json-stable-stringify: 2.1.0
       node-cache: 5.1.2
       xxhash-wasm: 1.1.0
 
-  '@medusajs/cart@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/cart@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
 
-  '@medusajs/cli@2.24.0(@types/node@20.19.27)':
+  '@medusajs/cli@2.24.1(@types/node@20.19.27)':
     dependencies:
-      '@medusajs/deps': 2.24.0(@types/node@20.19.27)
-      '@medusajs/telemetry': 2.24.0
-      '@medusajs/utils': 2.24.0(@types/node@20.19.27)(express@5.3.0)
+      '@medusajs/deps': 2.24.1(@types/node@20.19.27)
+      '@medusajs/telemetry': 2.24.1
+      '@medusajs/utils': 2.24.1(@types/node@20.19.27)(express@5.3.0)
       '@types/express': 5.0.6
       configstore: 8.0.0
       dotenv: 18.0.9
@@ -10778,18 +10774,18 @@ snapshots:
       - supports-color
       - tedious
 
-  '@medusajs/cloud@2.24.0(@medusajs/admin-sdk@2.24.0)(@medusajs/cli@2.24.0(@types/node@20.19.27))(@medusajs/dashboard@2.24.0(@sinclair/typebox@0.34.41)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(ajv-formats@2.1.1(ajv@8.13.0))(ajv@8.13.0)(typescript@6.0.3))(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(@medusajs/icons@2.24.0(react@19.3.1))(@medusajs/test-utils@2.24.0)(@medusajs/ui@4.3.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react-router-dom@7.18.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
+  '@medusajs/cloud@2.24.1(@medusajs/admin-sdk@2.24.1)(@medusajs/cli@2.24.1(@types/node@20.19.27))(@medusajs/dashboard@2.24.1(@sinclair/typebox@0.34.41)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(ajv-formats@2.1.1(ajv@8.13.0))(ajv@8.13.0)(typescript@6.0.3))(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(@medusajs/icons@2.24.1(react@19.3.1))(@medusajs/test-utils@2.24.1)(@medusajs/ui@4.3.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react-router-dom@7.18.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
-      '@medusajs/js-sdk': 2.24.0
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/js-sdk': 2.24.1
       '@tanstack/react-query': 5.107.1(@types/react@19.3.3)(react@19.3.1)
       dompurify: 3.5.0
     optionalDependencies:
-      '@medusajs/admin-sdk': 2.24.0
-      '@medusajs/cli': 2.24.0(@types/node@20.19.27)
-      '@medusajs/dashboard': 2.24.0(@sinclair/typebox@0.34.41)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(ajv-formats@2.1.1(ajv@8.13.0))(ajv@8.13.0)(typescript@6.0.3)
-      '@medusajs/icons': 2.24.0(react@19.3.1)
-      '@medusajs/test-utils': 2.24.0(@medusajs/core-flows@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)))(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(@medusajs/medusa@2.24.0)
+      '@medusajs/admin-sdk': 2.24.1
+      '@medusajs/cli': 2.24.1(@types/node@20.19.27)
+      '@medusajs/dashboard': 2.24.1(@sinclair/typebox@0.34.41)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(ajv-formats@2.1.1(ajv@8.13.0))(ajv@8.13.0)(typescript@6.0.3)
+      '@medusajs/icons': 2.24.1(react@19.3.1)
+      '@medusajs/test-utils': 2.24.1(@medusajs/core-flows@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)))(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(@medusajs/medusa@2.24.1)
       '@medusajs/ui': 4.3.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -10797,22 +10793,22 @@ snapshots:
     transitivePeerDependencies:
       - '@types/react'
 
-  '@medusajs/core-flows@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/core-flows@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
       csv-parse: 7.0.2
       deeks: 3.2.1
       json-2-csv: 5.6.0
 
-  '@medusajs/currency@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/currency@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
 
-  '@medusajs/customer@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/customer@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
 
-  '@medusajs/dashboard@2.24.0(@sinclair/typebox@0.34.41)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(ajv-formats@2.1.1(ajv@8.13.0))(ajv@8.13.0)(typescript@6.0.3)':
+  '@medusajs/dashboard@2.24.1(@sinclair/typebox@0.34.41)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(ajv-formats@2.1.1(ajv@8.13.0))(ajv@8.13.0)(typescript@6.0.3)':
     dependencies:
       '@ariakit/react': 0.4.20(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@babel/runtime': 8.1.0
@@ -10821,10 +10817,10 @@ snapshots:
       '@dnd-kit/utilities': 3.2.2(react@19.3.1)
       '@hookform/error-message': 2.0.1(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.92.0(@types/react@19.3.3)(react@19.3.1))(react@19.3.1)
       '@hookform/resolvers': 6.0.0(@sinclair/typebox@0.34.41)(ajv-formats@2.1.1(ajv@8.13.0))(ajv@8.13.0)(react-hook-form@7.92.0(@types/react@19.3.3)(react@19.3.1))(zod@4.6.7)
-      '@medusajs/admin-shared': 2.24.0
-      '@medusajs/icons': 2.24.0(react@19.3.1)
-      '@medusajs/js-sdk': 2.24.0
-      '@medusajs/ui': 4.3.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3)
+      '@medusajs/admin-shared': 2.24.1
+      '@medusajs/icons': 2.24.1(react@19.3.1)
+      '@medusajs/js-sdk': 2.24.1
+      '@medusajs/ui': 4.3.4(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3)
       '@radix-ui/react-dialog': 1.3.1(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@radix-ui/react-dismissable-layer': 1.2.1(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@tanstack/react-query': 5.107.1(@types/react@19.3.3)(react@19.3.1)
@@ -10883,7 +10879,7 @@ snapshots:
       - vest
       - yup
 
-  '@medusajs/deps@2.24.0(@types/node@20.19.27)':
+  '@medusajs/deps@2.24.1(@types/node@20.19.27)':
     dependencies:
       '@mikro-orm/cli': 6.6.17(pg@8.23.1)
       '@mikro-orm/core': 6.6.17
@@ -10911,13 +10907,13 @@ snapshots:
       - supports-color
       - tedious
 
-  '@medusajs/draft-order@2.24.0(@medusajs/admin-sdk@2.24.0)(@medusajs/cli@2.24.0(@types/node@20.19.27))(@medusajs/dashboard@2.24.0(@sinclair/typebox@0.34.41)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(ajv-formats@2.1.1(ajv@8.13.0))(ajv@8.13.0)(typescript@6.0.3))(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(@medusajs/icons@2.24.0(react@19.3.1))(@medusajs/test-utils@2.24.0)(@medusajs/ui@4.3.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3))(@sinclair/typebox@0.34.41)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(ajv-formats@2.1.1(ajv@8.13.0))(ajv@8.13.0)(react-dom@19.3.1(react@19.3.1))(react-router-dom@7.18.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
+  '@medusajs/draft-order@2.24.1(@medusajs/admin-sdk@2.24.1)(@medusajs/cli@2.24.1(@types/node@20.19.27))(@medusajs/dashboard@2.24.1(@sinclair/typebox@0.34.41)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(ajv-formats@2.1.1(ajv@8.13.0))(ajv@8.13.0)(typescript@6.0.3))(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(@medusajs/icons@2.24.1(react@19.3.1))(@medusajs/test-utils@2.24.1)(@medusajs/ui@4.3.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3))(@sinclair/typebox@0.34.41)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(ajv-formats@2.1.1(ajv@8.13.0))(ajv@8.13.0)(react-dom@19.3.1(react@19.3.1))(react-router-dom@7.18.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@ariakit/react': 0.4.20(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@babel/runtime': 8.1.0
       '@hookform/resolvers': 6.0.0(@sinclair/typebox@0.34.41)(ajv-formats@2.1.1(ajv@8.13.0))(ajv@8.13.0)(react-hook-form@7.92.0(@types/react@19.3.3)(react@19.3.1))(zod@4.6.7)
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
-      '@medusajs/js-sdk': 2.24.0
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/js-sdk': 2.24.1
       '@tanstack/react-query': 5.107.1(@types/react@19.3.3)(react@19.3.1)
       '@uiw/react-json-view': 2.0.0-alpha.39(@babel/runtime@8.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       date-fns: 4.4.0
@@ -10928,11 +10924,11 @@ snapshots:
       react-hook-form: 7.92.0(@types/react@19.3.3)(react@19.3.1)
       zod: 4.6.7
     optionalDependencies:
-      '@medusajs/admin-sdk': 2.24.0
-      '@medusajs/cli': 2.24.0(@types/node@20.19.27)
-      '@medusajs/dashboard': 2.24.0(@sinclair/typebox@0.34.41)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(ajv-formats@2.1.1(ajv@8.13.0))(ajv@8.13.0)(typescript@6.0.3)
-      '@medusajs/icons': 2.24.0(react@19.3.1)
-      '@medusajs/test-utils': 2.24.0(@medusajs/core-flows@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)))(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(@medusajs/medusa@2.24.0)
+      '@medusajs/admin-sdk': 2.24.1
+      '@medusajs/cli': 2.24.1(@types/node@20.19.27)
+      '@medusajs/dashboard': 2.24.1(@sinclair/typebox@0.34.41)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(ajv-formats@2.1.1(ajv@8.13.0))(ajv@8.13.0)(typescript@6.0.3)
+      '@medusajs/icons': 2.24.1(react@19.3.1)
+      '@medusajs/test-utils': 2.24.1(@medusajs/core-flows@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)))(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(@medusajs/medusa@2.24.1)
       '@medusajs/ui': 4.3.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -10964,7 +10960,7 @@ snapshots:
       - vest
       - yup
 
-  '@medusajs/eslint-plugin@2.24.0(eslint@9.39.4(jiti@2.7.0))(typescript@6.0.3)':
+  '@medusajs/eslint-plugin@2.24.1(eslint@9.39.4(jiti@2.7.0))(typescript@6.0.3)':
     dependencies:
       '@typescript-eslint/parser': 8.74.0(eslint@9.39.4(jiti@2.7.0))(typescript@6.0.3)
       '@typescript-eslint/utils': 8.74.0(eslint@9.39.4(jiti@2.7.0))(typescript@6.0.3)
@@ -10975,13 +10971,13 @@ snapshots:
       - '@typescript/native'
       - supports-color
 
-  '@medusajs/event-bus-local@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/event-bus-local@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
 
-  '@medusajs/event-bus-redis@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(pg@8.20.0)(redis@6.3.1(@opentelemetry/api@1.10.0))':
+  '@medusajs/event-bus-redis@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(pg@8.20.0)(redis@6.3.1(@opentelemetry/api@1.10.0))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
       bullmq: 6.7.6(ioredis@6.0.0)(pg@8.20.0)(redis@6.3.1(@opentelemetry/api@1.10.0))
       ioredis: 6.0.0
     transitivePeerDependencies:
@@ -10990,34 +10986,34 @@ snapshots:
       - redis
       - supports-color
 
-  '@medusajs/file-local@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/file-local@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
 
-  '@medusajs/file-s3@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/file-s3@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
       '@aws-sdk/client-s3': 3.1160.0
       '@aws-sdk/lib-storage': 3.1160.0(@aws-sdk/client-s3@3.1160.0)
       '@aws-sdk/s3-request-presigner': 3.1160.0
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
       ulid: 3.0.2
 
-  '@medusajs/file@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/file@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
 
-  '@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)':
+  '@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)':
     dependencies:
       '@aws-sdk/client-dynamodb': 3.1160.0
       '@jercle/yargonaut': 1.1.5
-      '@medusajs/cli': 2.24.0(@types/node@20.19.27)
-      '@medusajs/deps': 2.24.0(@types/node@20.19.27)
-      '@medusajs/modules-sdk': 2.24.0(@types/node@20.19.27)(express@5.3.0)
-      '@medusajs/orchestration': 2.24.0(@types/node@20.19.27)(express@5.3.0)
-      '@medusajs/telemetry': 2.24.0
-      '@medusajs/types': 2.24.0(express@5.3.0)(redis@6.3.1(@opentelemetry/api@1.10.0))(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))
-      '@medusajs/utils': 2.24.0(@types/node@20.19.27)(express@5.3.0)
-      '@medusajs/workflows-sdk': 2.24.0(@types/node@20.19.27)(express@5.3.0)
+      '@medusajs/cli': 2.24.1(@types/node@20.19.27)
+      '@medusajs/deps': 2.24.1(@types/node@20.19.27)
+      '@medusajs/modules-sdk': 2.24.1(@types/node@20.19.27)(express@5.3.0)
+      '@medusajs/orchestration': 2.24.1(@types/node@20.19.27)(express@5.3.0)
+      '@medusajs/telemetry': 2.24.1
+      '@medusajs/types': 2.24.1(express@5.3.0)(redis@6.3.1(@opentelemetry/api@1.10.0))(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))
+      '@medusajs/utils': 2.24.1(@types/node@20.19.27)(express@5.3.0)
+      '@medusajs/workflows-sdk': 2.24.1(@types/node@20.19.27)(express@5.3.0)
       '@types/express': 5.0.6
       chokidar: 6.0.0
       compression: 1.8.2
@@ -11054,121 +11050,121 @@ snapshots:
       - vite
       - zod
 
-  '@medusajs/fulfillment-manual@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/fulfillment-manual@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
 
-  '@medusajs/fulfillment@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/fulfillment@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
 
   '@medusajs/icons@2.23.0(react@19.3.1)':
     dependencies:
       react: 19.3.1
 
-  '@medusajs/icons@2.24.0(react@19.3.1)':
+  '@medusajs/icons@2.24.1(react@19.3.1)':
     dependencies:
       react: 19.3.1
 
-  '@medusajs/index@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/index@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
 
-  '@medusajs/instantsearch-adapter@2.24.0': {}
+  '@medusajs/instantsearch-adapter@2.24.1': {}
 
-  '@medusajs/inventory@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/inventory@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
 
-  '@medusajs/js-sdk@2.24.0':
+  '@medusajs/js-sdk@2.24.1':
     dependencies:
       fetch-event-stream: 0.1.6
       qs: 6.17.1
 
-  '@medusajs/link-modules@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/link-modules@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
 
-  '@medusajs/locking-postgres@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/locking-postgres@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
 
-  '@medusajs/locking-redis@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/locking-redis@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
       ioredis: 6.0.0
     transitivePeerDependencies:
       - supports-color
 
-  '@medusajs/locking@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/locking@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
 
-  '@medusajs/medusa@2.24.0(gb4rde2kilyhlxotarccbtpjpi)':
+  '@medusajs/medusa@2.24.1(2gal3qx7u2uw5yu6ig6qjb45j4)':
     dependencies:
       '@inquirer/checkbox': 5.2.8(@types/node@20.19.27)
       '@inquirer/confirm': 6.3.5(@types/node@20.19.27)
       '@inquirer/input': 5.1.9(@types/node@20.19.27)
-      '@medusajs/admin-bundler': 2.24.0(@sinclair/typebox@0.34.41)(@types/node@20.19.27)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(ajv-formats@2.1.1(ajv@8.13.0))(ajv@8.13.0)(esbuild@0.28.2)(jiti@2.7.0)(picomatch@4.0.7)(terser@5.44.1)(typescript@6.0.3)(yaml@2.9.0)
-      '@medusajs/analytics': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/analytics-local': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/analytics-posthog': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(posthog-node@5.17.4)
-      '@medusajs/api-key': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/audit': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/auth': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/auth-emailpass': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/auth-github': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/auth-google': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/auth-oidc': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/bundler': 2.24.0
-      '@medusajs/cache-inmemory': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/cache-redis': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/caching': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(awilix@14.0.2)
-      '@medusajs/caching-redis': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/cart': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/cloud': 2.24.0(@medusajs/admin-sdk@2.24.0)(@medusajs/cli@2.24.0(@types/node@20.19.27))(@medusajs/dashboard@2.24.0(@sinclair/typebox@0.34.41)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(ajv-formats@2.1.1(ajv@8.13.0))(ajv@8.13.0)(typescript@6.0.3))(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(@medusajs/icons@2.24.0(react@19.3.1))(@medusajs/test-utils@2.24.0)(@medusajs/ui@4.3.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react-router-dom@7.18.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
-      '@medusajs/core-flows': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/currency': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/customer': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/draft-order': 2.24.0(@medusajs/admin-sdk@2.24.0)(@medusajs/cli@2.24.0(@types/node@20.19.27))(@medusajs/dashboard@2.24.0(@sinclair/typebox@0.34.41)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(ajv-formats@2.1.1(ajv@8.13.0))(ajv@8.13.0)(typescript@6.0.3))(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(@medusajs/icons@2.24.0(react@19.3.1))(@medusajs/test-utils@2.24.0)(@medusajs/ui@4.3.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3))(@sinclair/typebox@0.34.41)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(ajv-formats@2.1.1(ajv@8.13.0))(ajv@8.13.0)(react-dom@19.3.1(react@19.3.1))(react-router-dom@7.18.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
-      '@medusajs/event-bus-local': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/event-bus-redis': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(pg@8.20.0)(redis@6.3.1(@opentelemetry/api@1.10.0))
-      '@medusajs/file': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/file-local': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/file-s3': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
-      '@medusajs/fulfillment': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/fulfillment-manual': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/index': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/inventory': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/link-modules': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/locking': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/locking-postgres': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/locking-redis': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/notification': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/notification-local': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/notification-sendgrid': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/order': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/payment': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(@types/node@20.19.27)
-      '@medusajs/payment-adyen': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/payment-stripe': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(@types/node@20.19.27)
-      '@medusajs/pricing': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/product': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/promotion': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/rbac': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/region': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/sales-channel': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/search': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/search-postgres': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/settings': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/stock-location': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/store': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/tax': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/telemetry': 2.24.0
-      '@medusajs/translation': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/user': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/workflow-engine-inmemory': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/workflow-engine-redis': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(pg@8.20.0)(redis@6.3.1(@opentelemetry/api@1.10.0))
+      '@medusajs/admin-bundler': 2.24.1(@sinclair/typebox@0.34.41)(@types/node@20.19.27)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(ajv-formats@2.1.1(ajv@8.13.0))(ajv@8.13.0)(esbuild@0.28.2)(jiti@2.7.0)(picomatch@4.0.7)(terser@5.44.1)(typescript@6.0.3)(yaml@2.9.0)
+      '@medusajs/analytics': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/analytics-local': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/analytics-posthog': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(posthog-node@5.17.4)
+      '@medusajs/api-key': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/audit': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/auth': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/auth-emailpass': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/auth-github': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/auth-google': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/auth-oidc': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/bundler': 2.24.1
+      '@medusajs/cache-inmemory': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/cache-redis': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/caching': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(awilix@14.0.2)
+      '@medusajs/caching-redis': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/cart': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/cloud': 2.24.1(@medusajs/admin-sdk@2.24.1)(@medusajs/cli@2.24.1(@types/node@20.19.27))(@medusajs/dashboard@2.24.1(@sinclair/typebox@0.34.41)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(ajv-formats@2.1.1(ajv@8.13.0))(ajv@8.13.0)(typescript@6.0.3))(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(@medusajs/icons@2.24.1(react@19.3.1))(@medusajs/test-utils@2.24.1)(@medusajs/ui@4.3.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react-router-dom@7.18.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+      '@medusajs/core-flows': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/currency': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/customer': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/draft-order': 2.24.1(@medusajs/admin-sdk@2.24.1)(@medusajs/cli@2.24.1(@types/node@20.19.27))(@medusajs/dashboard@2.24.1(@sinclair/typebox@0.34.41)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(ajv-formats@2.1.1(ajv@8.13.0))(ajv@8.13.0)(typescript@6.0.3))(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(@medusajs/icons@2.24.1(react@19.3.1))(@medusajs/test-utils@2.24.1)(@medusajs/ui@4.3.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3))(@sinclair/typebox@0.34.41)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(ajv-formats@2.1.1(ajv@8.13.0))(ajv@8.13.0)(react-dom@19.3.1(react@19.3.1))(react-router-dom@7.18.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+      '@medusajs/event-bus-local': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/event-bus-redis': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(pg@8.20.0)(redis@6.3.1(@opentelemetry/api@1.10.0))
+      '@medusajs/file': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/file-local': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/file-s3': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/fulfillment': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/fulfillment-manual': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/index': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/inventory': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/link-modules': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/locking': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/locking-postgres': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/locking-redis': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/notification': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/notification-local': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/notification-sendgrid': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/order': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/payment': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(@types/node@20.19.27)
+      '@medusajs/payment-adyen': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/payment-stripe': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(@types/node@20.19.27)
+      '@medusajs/pricing': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/product': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/promotion': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/rbac': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/region': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/sales-channel': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/search': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/search-postgres': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/settings': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/stock-location': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/store': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/tax': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/telemetry': 2.24.1
+      '@medusajs/translation': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/user': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/workflow-engine-inmemory': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/workflow-engine-redis': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(pg@8.20.0)(redis@6.3.1(@opentelemetry/api@1.10.0))
       boxen: 9.0.0
       chokidar: 6.0.0
       compression: 1.8.2
@@ -11245,11 +11241,11 @@ snapshots:
       - yaml
       - yup
 
-  '@medusajs/modules-sdk@2.24.0(@types/node@20.19.27)(express@5.3.0)':
+  '@medusajs/modules-sdk@2.24.1(@types/node@20.19.27)(express@5.3.0)':
     dependencies:
-      '@medusajs/deps': 2.24.0(@types/node@20.19.27)
-      '@medusajs/query': 2.24.0(@types/node@20.19.27)(express@5.3.0)
-      '@medusajs/utils': 2.24.0(@types/node@20.19.27)(express@5.3.0)
+      '@medusajs/deps': 2.24.1(@types/node@20.19.27)
+      '@medusajs/query': 2.24.1(@types/node@20.19.27)(express@5.3.0)
+      '@medusajs/utils': 2.24.1(@types/node@20.19.27)(express@5.3.0)
     transitivePeerDependencies:
       - '@types/node'
       - better-sqlite3
@@ -11264,29 +11260,29 @@ snapshots:
       - supports-color
       - tedious
 
-  '@medusajs/notification-local@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/notification-local@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
 
-  '@medusajs/notification-sendgrid@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/notification-sendgrid@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
       '@sendgrid/mail': 8.1.6
     transitivePeerDependencies:
       - debug
       - supports-color
 
-  '@medusajs/notification@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/notification@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
-      '@medusajs/oidc': 2.24.0
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/oidc': 2.24.1
 
-  '@medusajs/oidc@2.24.0': {}
+  '@medusajs/oidc@2.24.1': {}
 
-  '@medusajs/orchestration@2.24.0(@types/node@20.19.27)(express@5.3.0)':
+  '@medusajs/orchestration@2.24.1(@types/node@20.19.27)(express@5.3.0)':
     dependencies:
-      '@medusajs/deps': 2.24.0(@types/node@20.19.27)
-      '@medusajs/utils': 2.24.0(@types/node@20.19.27)(express@5.3.0)
+      '@medusajs/deps': 2.24.1(@types/node@20.19.27)
+      '@medusajs/utils': 2.24.1(@types/node@20.19.27)(express@5.3.0)
       ulid: 3.0.2
     transitivePeerDependencies:
       - '@types/node'
@@ -11302,48 +11298,48 @@ snapshots:
       - supports-color
       - tedious
 
-  '@medusajs/order@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/order@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
 
-  '@medusajs/payment-adyen@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/payment-adyen@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
       '@adyen/api-library': 32.2.0
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
     transitivePeerDependencies:
       - supports-color
 
-  '@medusajs/payment-stripe@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(@types/node@20.19.27)':
+  '@medusajs/payment-stripe@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(@types/node@20.19.27)':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
       stripe: 23.1.0(@types/node@20.19.27)
     transitivePeerDependencies:
       - '@types/node'
 
-  '@medusajs/payment@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(@types/node@20.19.27)':
+  '@medusajs/payment@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(@types/node@20.19.27)':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
-      '@medusajs/oidc': 2.24.0
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/oidc': 2.24.1
       stripe: 23.1.0(@types/node@20.19.27)
     transitivePeerDependencies:
       - '@types/node'
 
-  '@medusajs/pricing@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/pricing@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
 
-  '@medusajs/product@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/product@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
 
-  '@medusajs/promotion@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/promotion@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
 
-  '@medusajs/query@2.24.0(@types/node@20.19.27)(express@5.3.0)':
+  '@medusajs/query@2.24.1(@types/node@20.19.27)(express@5.3.0)':
     dependencies:
-      '@medusajs/deps': 2.24.0(@types/node@20.19.27)
-      '@medusajs/utils': 2.24.0(@types/node@20.19.27)(express@5.3.0)
+      '@medusajs/deps': 2.24.1(@types/node@20.19.27)
+      '@medusajs/utils': 2.24.1(@types/node@20.19.27)(express@5.3.0)
     transitivePeerDependencies:
       - '@types/node'
       - better-sqlite3
@@ -11358,44 +11354,44 @@ snapshots:
       - supports-color
       - tedious
 
-  '@medusajs/rbac@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/rbac@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
 
-  '@medusajs/region@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/region@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
 
-  '@medusajs/sales-channel@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/sales-channel@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
 
-  '@medusajs/search-postgres@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/search-postgres@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
 
-  '@medusajs/search@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/search@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
-      '@medusajs/oidc': 2.24.0
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/oidc': 2.24.1
 
-  '@medusajs/settings@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/settings@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
 
-  '@medusajs/stock-location@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/stock-location@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
 
-  '@medusajs/store@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/store@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
 
-  '@medusajs/tax@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/tax@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
 
-  '@medusajs/telemetry@2.24.0':
+  '@medusajs/telemetry@2.24.1':
     dependencies:
       '@babel/runtime': 8.1.0
       axios: 1.21.0
@@ -11408,25 +11404,25 @@ snapshots:
       - debug
       - supports-color
 
-  '@medusajs/test-utils@2.24.0(@medusajs/core-flows@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)))(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(@medusajs/medusa@2.24.0)':
+  '@medusajs/test-utils@2.24.1(@medusajs/core-flows@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)))(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(@medusajs/medusa@2.24.1)':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
       '@types/express': 5.0.6
       axios: 1.21.0
       express: 5.3.0
       ulid: 3.0.2
     optionalDependencies:
-      '@medusajs/core-flows': 2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
-      '@medusajs/medusa': 2.24.0(gb4rde2kilyhlxotarccbtpjpi)
+      '@medusajs/core-flows': 2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))
+      '@medusajs/medusa': 2.24.1(2gal3qx7u2uw5yu6ig6qjb45j4)
     transitivePeerDependencies:
       - debug
       - supports-color
 
-  '@medusajs/translation@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/translation@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
 
-  '@medusajs/types@2.24.0(express@5.3.0)(redis@6.3.1(@opentelemetry/api@1.10.0))(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@1.21.7)(terser@5.44.1)(yaml@2.9.0))':
+  '@medusajs/types@2.24.1(express@5.3.0)(redis@6.3.1(@opentelemetry/api@1.10.0))(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@1.21.7)(terser@5.44.1)(yaml@2.9.0))':
     dependencies:
       bignumber.js: 11.1.5
     optionalDependencies:
@@ -11434,7 +11430,7 @@ snapshots:
       redis: 6.3.1(@opentelemetry/api@1.10.0)
       vite: 8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@1.21.7)(terser@5.44.1)(yaml@2.9.0)
 
-  '@medusajs/types@2.24.0(express@5.3.0)(redis@6.3.1(@opentelemetry/api@1.10.0))(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))':
+  '@medusajs/types@2.24.1(express@5.3.0)(redis@6.3.1(@opentelemetry/api@1.10.0))(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))':
     dependencies:
       bignumber.js: 11.1.5
     optionalDependencies:
@@ -11442,13 +11438,13 @@ snapshots:
       redis: 6.3.1(@opentelemetry/api@1.10.0)
       vite: 8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0)
 
-  '@medusajs/ui-preset@2.24.0(tailwindcss@3.4.19(yaml@2.9.0))':
+  '@medusajs/ui-preset@2.24.1(tailwindcss@3.4.19(yaml@2.9.0))':
     dependencies:
       tailwindcss: 3.4.19(yaml@2.9.0)
       tailwindcss-animate: 1.0.7(tailwindcss@3.4.19(yaml@2.9.0))
       tw-animate-css: 1.4.0
 
-  '@medusajs/ui-preset@2.24.0(tailwindcss@4.3.5)':
+  '@medusajs/ui-preset@2.24.1(tailwindcss@4.3.5)':
     dependencies:
       tailwindcss: 4.3.5
       tailwindcss-animate: 1.0.7(tailwindcss@4.3.5)
@@ -11483,13 +11479,13 @@ snapshots:
       - '@types/react-dom'
       - typescript
 
-  '@medusajs/ui@4.3.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3)':
+  '@medusajs/ui@4.3.4(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3)':
     dependencies:
       '@dnd-kit/core': 6.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@dnd-kit/sortable': 10.0.0(@dnd-kit/core@6.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@dnd-kit/utilities': 3.2.2(react@19.3.1)
       '@internationalized/date': 3.12.4
-      '@medusajs/icons': 2.24.0(react@19.3.1)
+      '@medusajs/icons': 2.24.1(react@19.3.1)
       '@radix-ui/react-dialog': 1.3.1(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@radix-ui/react-dismissable-layer': 1.2.1(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@tanstack/react-table': 9.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -11512,18 +11508,18 @@ snapshots:
       - '@types/react-dom'
       - typescript
 
-  '@medusajs/user@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/user@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
       jsonwebtoken: 9.0.3
 
-  '@medusajs/utils@2.24.0(@types/node@20.19.27)(express@5.3.0)':
+  '@medusajs/utils@2.24.1(@types/node@20.19.27)(express@5.3.0)':
     dependencies:
       '@graphql-codegen/core': 7.0.0(graphql@17.0.2)
       '@graphql-codegen/typescript': 7.0.1(graphql@17.0.2)
       '@graphql-tools/merge': 10.0.8(graphql@17.0.2)
       '@graphql-tools/schema': 11.0.8(graphql@17.0.2)
-      '@medusajs/deps': 2.24.0(@types/node@20.19.27)
+      '@medusajs/deps': 2.24.1(@types/node@20.19.27)
       '@types/pluralize': 0.0.33
       bignumber.js: 11.1.5
       dotenv: 18.0.9
@@ -11547,15 +11543,15 @@ snapshots:
       - supports-color
       - tedious
 
-  '@medusajs/workflow-engine-inmemory@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
+  '@medusajs/workflow-engine-inmemory@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
       cron-parser: 5.10.4
       ulid: 3.0.2
 
-  '@medusajs/workflow-engine-redis@2.24.0(@medusajs/framework@2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(pg@8.20.0)(redis@6.3.1(@opentelemetry/api@1.10.0))':
+  '@medusajs/workflow-engine-redis@2.24.1(@medusajs/framework@2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7))(pg@8.20.0)(redis@6.3.1(@opentelemetry/api@1.10.0))':
     dependencies:
-      '@medusajs/framework': 2.24.0(@medusajs/cli@2.24.0(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
+      '@medusajs/framework': 2.24.1(@medusajs/cli@2.24.1(@types/node@20.19.27))(@opentelemetry/api@1.10.0)(@types/node@20.19.27)(vite@8.3.8(@types/node@20.19.27)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.44.1)(yaml@2.9.0))(zod@4.6.7)
       bullmq: 6.7.6(ioredis@6.0.0)(pg@8.20.0)(redis@6.3.1(@opentelemetry/api@1.10.0))
       ioredis: 6.0.0
       ulid: 3.0.2
@@ -11565,12 +11561,12 @@ snapshots:
       - redis
       - supports-color
 
-  '@medusajs/workflows-sdk@2.24.0(@types/node@20.19.27)(express@5.3.0)':
+  '@medusajs/workflows-sdk@2.24.1(@types/node@20.19.27)(express@5.3.0)':
     dependencies:
-      '@medusajs/deps': 2.24.0(@types/node@20.19.27)
-      '@medusajs/modules-sdk': 2.24.0(@types/node@20.19.27)(express@5.3.0)
-      '@medusajs/orchestration': 2.24.0(@types/node@20.19.27)(express@5.3.0)
-      '@medusajs/utils': 2.24.0(@types/node@20.19.27)(express@5.3.0)
+      '@medusajs/deps': 2.24.1(@types/node@20.19.27)
+      '@medusajs/modules-sdk': 2.24.1(@types/node@20.19.27)(express@5.3.0)
+      '@medusajs/orchestration': 2.24.1(@types/node@20.19.27)(express@5.3.0)
+      '@medusajs/utils': 2.24.1(@types/node@20.19.27)(express@5.3.0)
       ulid: 3.0.2
     transitivePeerDependencies:
       - '@types/node'
@@ -13287,11 +13283,11 @@ snapshots:
 
   '@swc/helpers@0.5.17':
     dependencies:
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   '@swc/helpers@0.5.18':
     dependencies:
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   '@swc/helpers@0.5.23':
     dependencies:
@@ -14121,7 +14117,7 @@ snapshots:
 
   aria-hidden@1.2.6:
     dependencies:
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   aria-query@5.3.2: {}
 
@@ -14868,7 +14864,7 @@ snapshots:
   enhanced-resolve@5.18.4:
     dependencies:
       graceful-fs: 4.2.11
-      tapable: 2.3.0
+      tapable: 2.3.4
 
   enhanced-resolve@5.27.0:
     dependencies:
@@ -17815,7 +17811,7 @@ snapshots:
     dependencies:
       react: 19.3.1
       react-style-singleton: 2.2.3(@types/react@19.3.3)(react@19.3.1)
-      tslib: 2.8.1
+      tslib: 2.9.1
     optionalDependencies:
       '@types/react': 19.3.3
 
@@ -17824,7 +17820,7 @@ snapshots:
       react: 19.3.1
       react-remove-scroll-bar: 2.3.8(@types/react@19.3.3)(react@19.3.1)
       react-style-singleton: 2.2.3(@types/react@19.3.3)(react@19.3.1)
-      tslib: 2.8.1
+      tslib: 2.9.1
       use-callback-ref: 1.3.3(@types/react@19.3.3)(react@19.3.1)
       use-sidecar: 1.1.3(@types/react@19.3.3)(react@19.3.1)
     optionalDependencies:
@@ -17858,7 +17854,7 @@ snapshots:
     dependencies:
       get-nonce: 1.0.1
       react: 19.3.1
-      tslib: 2.8.1
+      tslib: 2.9.1
     optionalDependencies:
       '@types/react': 19.3.3
 
@@ -18418,7 +18414,7 @@ snapshots:
       lines-and-columns: 1.2.4
       mz: 2.7.0
       pirates: 4.0.7
-      tinyglobby: 0.2.15
+      tinyglobby: 0.2.17
       ts-interface-checker: 0.1.13
 
   supports-color@7.2.0:
@@ -18534,11 +18530,6 @@ snapshots:
   tildify@2.0.0: {}
 
   timeout-signal@2.0.0: {}
-
-  tinyglobby@0.2.15:
-    dependencies:
-      fdir: 6.5.0(picomatch@4.0.7)
-      picomatch: 4.0.7
 
   tinyglobby@0.2.17:
     dependencies:
@@ -18822,7 +18813,7 @@ snapshots:
   use-callback-ref@1.3.3(@types/react@19.3.3)(react@19.3.1):
     dependencies:
       react: 19.3.1
-      tslib: 2.8.1
+      tslib: 2.9.1
     optionalDependencies:
       '@types/react': 19.3.3
 
@@ -18830,7 +18821,7 @@ snapshots:
     dependencies:
       detect-node-es: 1.1.0
       react: 19.3.1
-      tslib: 2.8.1
+      tslib: 2.9.1
     optionalDependencies:
       '@types/react': 19.3.3
 

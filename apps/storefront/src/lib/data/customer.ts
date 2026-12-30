@@ -36,7 +36,8 @@ export const retrieveCustomer = async (): Promise<B2BCustomer | null> => {
     .fetch<{ customer: B2BCustomer }>(`/store/customers/me`, {
       method: "GET",
       query: {
-        fields: "*employee, *orders",
+        fields:
+          "*employee, +employee.company.spending_limit_reset_frequency, *orders",
       },
       headers,
       next,

@@ -1,6 +1,9 @@
 import { completeCartWorkflow } from "@medusajs/core-flows";
 import { StepResponse } from "@medusajs/framework/workflows-sdk";
-import { ContainerRegistrationKeys } from "@medusajs/framework/utils";
+import {
+  ContainerRegistrationKeys,
+  MedusaError,
+} from "@medusajs/framework/utils";
 import { getCartApprovalStatus } from "../../utils/get-cart-approval-status";
 import { checkSpendingLimit } from "../../utils/check-spending-limit";
 import { HttpTypes } from "@medusajs/framework/types";
@@ -11,7 +14,7 @@ completeCartWorkflow.hooks.validate(async ({ cart }, { container }) => {
     data: [queryCart],
   } = await query.graph({
     entity: "cart",
-    fields: ["approvals.*", "customer_id", "total"],
+    fields: ["approvals.*", "customer_id", "total", "completed_at"],
     filters: {
       id: cart.id,
     },
@@ -24,13 +27,20 @@ completeCartWorkflow.hooks.validate(async ({ cart }, { container }) => {
     throw new Error("Cart is pending approval");
   }
 
-  // Check if spending limit will be exceeded
-  if (queryCart.customer_id) {
+  // Check if spending limit will be exceeded. This hook also runs when a completed
+  // cart is retried, where the cart's own order would count against the limit.
+  if (queryCart.customer_id && !queryCart.completed_at) {
     const {
       data: [customer],
     } = await query.graph({
       entity: "customer",
-      fields: ["employee.spending_limit"],
+      fields: [
+        "employee.spending_limit",
+        "employee.company.spending_limit_reset_frequency",
+        "orders.total",
+        "orders.created_at",
+        "orders.status",
+      ],
       filters: {
         id: queryCart.customer_id,
       },
@@ -43,7 +53,10 @@ completeCartWorkflow.hooks.validate(async ({ cart }, { container }) => {
       );
 
       if (spendLimitExceeded) {
-        throw new Error("Cart total exceeds spending limit");
+        throw new MedusaError(
+          MedusaError.Types.NOT_ALLOWED,
+          "Cart total exceeds spending limit"
+        );
       }
     }
   }

@@ -17,7 +17,7 @@ export function getSpendWindow(company: any): {
     case ModuleCompanySpendingLimitResetFrequency.NEVER:
       return { start: new Date(0), end: now } // Never resets
     case ModuleCompanySpendingLimitResetFrequency.DAILY:
-      return { start: new Date(now.setHours(0, 0, 0, 0)), end: now } // Window is the current day up to now
+      return { start: new Date(new Date(now).setHours(0, 0, 0, 0)), end: now } // Window is the current day up to now
     case ModuleCompanySpendingLimitResetFrequency.WEEKLY:
       const startOfWeek = new Date(now)
       startOfWeek.setDate(now.getDate() - now.getDay())
@@ -32,12 +32,18 @@ export function getSpendWindow(company: any): {
   }
 }
 
+const EXCLUDED_ORDER_STATUSES = ["canceled", "draft"]
+
 export function getOrderTotalInSpendWindow(
   orders: HttpTypes.StoreOrder[],
   spendWindow: { start: Date; end: Date }
 ): number {
   return (
     orders.reduce((acc, order) => {
+      if (EXCLUDED_ORDER_STATUSES.includes(order.status)) {
+        return acc
+      }
+
       const orderDate = new Date(order.created_at)
       if (orderDate >= spendWindow.start && orderDate <= spendWindow.end) {
         return acc + order.total

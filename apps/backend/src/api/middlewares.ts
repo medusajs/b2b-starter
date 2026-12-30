@@ -9,7 +9,12 @@ export default defineMiddlewares({
     ...storeMiddlewares,
     {
       matcher: "/store/customers/me",
-      middlewares: [allowFields("employee")],
+      middlewares: [
+        allowFields(
+          "employee",
+          "employee.company.spending_limit_reset_frequency"
+        ),
+      ],
     },
     {
       matcher: "/store/carts",
